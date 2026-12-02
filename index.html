@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Digital SAT Mock Practice</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #171a23;
+    --surface-2: #1f2430;
+    --border: #2c3344;
+    --text: #e6e9f2;
+    --muted: #9aa4b8;
+    --accent: #4f7cff;
+    --accent-hover: #3b67eb;
+    --good: #22c55e;
+    --bad: #ef4444;
+    --warn: #f59e0b;
+    --hl: rgba(250, 204, 21, 0.32);
+  }
+  body.light {
+    --bg: #f6f7fb;
+    --surface: #ffffff;
+    --surface-2: #eef1f7;
+    --border: #d5dce8;
+    --text: #161925;
+    --muted: #5a6478;
+    --hl: rgba(250, 204, 21, 0.45);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); border-radius: 8px; padding: 8px 14px; transition: 0.15s; }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button.primary:hover:not(:disabled) { background: var(--accent-hover); }
+  button.ghost { background: transparent; border-color: transparent; }
+  button.ghost:hover { background: var(--surface-2); }
+  .hidden { display: none !important; }
+
+  /* Home Screen */
+  #home-view { max-width: 940px; margin: 0 auto; padding: 48px 20px; }
+  .brand { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; gap: 12px; flex-wrap: wrap; }
+  .brand h1 { margin: 0; font-size: 1.7rem; letter-spacing: -0.02em; }
+  .brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
+  .test-grid { display: grid; gap: 16px; }
+  .test-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .test-card h2 { margin: 0 0 6px; font-size: 1.15rem; }
+  .test-card .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tag { font-size: 0.78rem; padding: 3px 9px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); }
+  .mod-quick { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .mod-quick button { font-size: 0.82rem; padding: 5px 10px; }
+  .card-actions { display: flex; flex-direction: column; gap: 8px; align-items: stretch; min-width: 155px; }
+  .local-loader { margin-top: 28px; padding: 18px 20px; border: 1px dashed var(--border); border-radius: 12px; background: var(--surface); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .local-loader span { color: var(--muted); font-size: 0.9rem; }
+
+  /* Exam Shell */
+  #exam-view { display: flex; flex-direction: column; height: 100vh; }
+  .topbar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 10px 18px; background: var(--surface); border-bottom: 1px solid var(--border); gap: 10px; }
+  .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .mod-label { font-weight: 600; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .timer-box { text-align: center; }
+  .timer-time { font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0.03em; }
+  .timer-time.low { color: var(--bad); }
+  .timer-toggle { font-size: 0.72rem; padding: 2px 10px; margin-top: 2px; border-radius: 999px; }
+  .topbar-right { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+
+  .main-stage { flex: 1; overflow: hidden; display: flex; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; width: 100%; height: 100%; }
+  .pane { overflow-y: auto; padding: 28px 34px; line-height: 1.72; font-size: 1.03rem; }
+  .pane-left { border-right: 1px solid var(--border); font-family: Georgia, "Times New Roman", serif; }
+  .pane-left .intro { color: var(--muted); font-style: italic; margin-top: 0; }
+  .pane-left .poem { padding-left: 18px; border-left: 2px solid var(--border); margin: 16px 0; }
+  .pane-left mark { background: var(--hl); color: inherit; padding: 1px 2px; border-radius: 3px; cursor: pointer; }
+  .notes-list { padding-left: 20px; }
+  .notes-list li { margin-bottom: 8px; }
+  .single-stage { width: 100%; overflow-y: auto; padding: 28px 24px; }
+  .single-inner { max-width: 820px; margin: 0 auto; line-height: 1.65; font-size: 1.03rem; }
+
+  /* Tables & Figures */
+  .table-title { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-weight: 600; font-size: 0.92rem; margin-bottom: 8px; text-align: center; }
+  .sat-table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 0.88rem; }
+  .sat-table.compact { width: auto; margin: 14px auto; min-width: 240px; }
+  .sat-table th, .sat-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+  .sat-table th { background: var(--surface-2); font-weight: 600; }
+  .mini-table { border-collapse: collapse; font-size: 0.88rem; }
+  .mini-table th, .mini-table td { border: 1px solid var(--border); padding: 4px 12px; text-align: center; }
+  .q-fig { display: block; max-width: 100%; max-height: 360px; margin: 0 auto 18px; border-radius: 8px; background: #fff; padding: 8px; }
+  .choice-fig { display: block; max-width: 100%; max-height: 230px; border-radius: 6px; background: #fff; padding: 4px; }
+
+  /* Question Header & Choices */
+  .q-bar { display: flex; align-items: center; justify-content: space-between; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 6px 12px; margin-bottom: 18px; gap: 10px; }
+  .q-bar-left { display: flex; align-items: center; gap: 10px; }
+  .q-num-badge { background: var(--text); color: var(--bg); font-weight: 700; min-width: 30px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 0.9rem; }
+  .flag-btn.flagged { color: var(--warn); border-color: var(--warn); }
+  .elim-toggle.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .q-prompt { margin: 0 0 20px; }
+
+  .choices { display: grid; gap: 11px; }
+  .choices.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .choice-row { display: flex; align-items: stretch; gap: 8px; }
+  .choice-btn { flex: 1; display: flex; align-items: flex-start; gap: 12px; text-align: left; padding: 13px 15px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 11px; line-height: 1.5; }
+  .choice-btn:hover { border-color: var(--accent); }
+  .choice-btn.selected { border-color: var(--accent); background: rgba(79, 124, 255, 0.14); }
+  .choice-btn.eliminated { opacity: 0.42; text-decoration: line-through; }
+  .choice-letter { flex-shrink: 0; width: 28px; height: 28px; border-radius: 999px; border: 1.5px solid var(--muted); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; margin-top: 1px; }
+  .choice-btn.selected .choice-letter { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .elim-x { width: 34px; padding: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--muted); }
+
+  /* SPR Input */
+  .spr-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; max-width: 440px; }
+  .spr-input { width: 100%; font-size: 1.25rem; padding: 10px 14px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--bg); color: var(--text); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .spr-input:focus { outline: none; border-color: var(--accent); }
+  .spr-hint { font-size: 0.82rem; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+
+  /* Footer */
+  .bottombar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 10px 18px; background: var(--surface); border-top: 1px solid var(--border); gap: 10px; }
+  .nav-pill { background: var(--text); color: var(--bg); font-weight: 600; padding: 9px 18px; border-radius: 10px; border: none; }
+  .bottom-right { display: flex; justify-content: flex-end; gap: 10px; }
+
+  /* Modals & Drawers */
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.62); display: flex; align-items: center; justify-content: center; z-index: 50; padding: 20px; }
+  .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; max-width: 680px; width: 100%; max-height: 86vh; overflow-y: auto; padding: 22px 24px; }
+  .modal.wide { max-width: 960px; }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .modal-head h3 { margin: 0; }
+  .nav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 9px; margin: 16px 0; }
+  .nav-cell { position: relative; height: 42px; display: flex; align-items: center; justify-content: center; font-weight: 600; border-radius: 8px; background: var(--surface-2); border: 1.5px dashed var(--border); }
+  .nav-cell.answered { background: var(--accent); border-style: solid; border-color: var(--accent); color: #fff; }
+  .nav-cell.current { outline: 2px solid var(--text); outline-offset: 2px; }
+  .nav-cell .dot { position: absolute; top: 3px; right: 4px; width: 7px; height: 7px; border-radius: 99px; background: var(--warn); }
+
+  /* Desmos Drawer */
+  .desmos-panel { position: fixed; right: 16px; bottom: 72px; width: min(560px, calc(100vw - 32px)); height: min(520px, calc(100vh - 150px)); background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,0.45); z-index: 45; display: flex; flex-direction: column; overflow: hidden; }
+  .desmos-head { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; background: var(--surface-2); border-bottom: 1px solid var(--border); font-size: 0.9rem; font-weight: 600; }
+  .desmos-panel iframe { flex: 1; border: none; background: #fff; }
+
+  /* Break & Results Views */
+  #break-view { max-width: 560px; margin: 80px auto; text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 36px 28px; }
+  #break-timer { font-size: 3rem; font-weight: 800; margin: 18px 0; font-variant-numeric: tabular-nums; }
+
+  #results-view { max-width: 1020px; margin: 0 auto; padding: 36px 20px 80px; }
+  .score-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 20px 0 28px; }
+  .scard { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+  .scard .lbl { color: var(--muted); font-size: 0.84rem; }
+  .scard .val { font-size: 1.75rem; font-weight: 800; margin-top: 4px; }
+  .cat-bar-bg { height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; min-width: 90px; }
+  .cat-bar-fill { height: 100%; background: var(--accent); border-radius: 99px; }
+
+  .review-filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 22px 0 14px; }
+  .review-filters button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .rev-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin-bottom: 14px; }
+  .rev-card.ok { border-left: 4px solid var(--good); }
+  .rev-card.wrong { border-left: 4px solid var(--bad); }
+  .rev-meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+  .badge-ok { color: var(--good); font-weight: 700; }
+  .badge-wrong { color: var(--bad); font-weight: 700; }
+  .rev-choices { display: grid; gap: 6px; margin: 12px 0; font-size: 0.94rem; }
+  .rev-choices.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rev-ch { padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); }
+  .rev-ch.key { border-color: var(--good); background: rgba(34, 197, 94, 0.12); }
+  .rev-ch.picked-wrong { border-color: var(--bad); background: rgba(239, 68, 68, 0.12); }
+  .exp-box { margin-top: 12px; padding: 12px 14px; background: var(--surface-2); border-radius: 8px; font-size: 0.94rem; line-height: 1.6; }
+
+  @media (max-width: 860px) {
+    .split { grid-template-columns: 1fr; overflow-y: auto; }
+    .pane-left { border-right: none; border-bottom: 1px solid var(--border); }
+    .pane { overflow-y: visible; padding: 20px 18px; }
+    .choices.grid-2, .rev-choices.grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HOME VIEW -->
+<div id="home-view">
+  <div class="brand">
+    <div>
+      <h1>Digital SAT Mock Practice</h1>
+      <p>Bluebook-style interface · Timed modules · Full explanations &amp; Score Tracker</p>
+    </div>
+    <button id="theme-btn-home" onclick="toggleTheme()">Light Mode</button>
+  </div>
+  <div id="test-list" class="test-grid">
+    <div class="test-card"><span>Loading mock tests…</span></div>
+  </div>
+  <div class="local-loader">
+    <span>Running locally without a server? Load any mock test <code>.json</code> file directly:</span>
+    <label>
+      <input type="file" id="local-json-input" accept=".json" class="hidden" />
+      <button type="button" onclick="document.getElementById('local-json-input').click()">Load Local JSON</button>
+    </label>
+  </div>
+</div>
+
+<!-- EXAM VIEW -->
+<div id="exam-view" class="hidden">
+  <div class="topbar">
+    <div class="topbar-left">
+      <button class="ghost" onclick="confirmExit()" title="Back to Home">← Home</button>
+      <span id="mod-title" class="mod-label"></span>
+      <button class="ghost" onclick="openDirections()">Directions</button>
+    </div>
+    <div class="timer-box">
+      <div id="timer-display" class="timer-time">32:00</div>
+      <button id="timer-hide-btn" class="timer-toggle" onclick="toggleTimerVisibility()">Hide</button>
+    </div>
+    <div class="topbar-right">
+      <button id="hl-btn" class="hidden" onclick="highlightSelection()" title="Select text in passage then click">Highlight</button>
+      <button id="calc-btn" class="hidden" onclick="toggleDesmos()">Calculator</button>
+      <button id="ref-btn" class="hidden" onclick="openRefSheet()">Reference</button>
+      <button id="theme-btn-exam" onclick="toggleTheme()">Light</button>
+    </div>
+  </div>
+
+  <div id="stage" class="main-stage"></div>
+
+  <div class="bottombar">
+    <div style="font-size:0.85rem;color:var(--muted)" id="footer-test-name"></div>
+    <button id="nav-pill" class="nav-pill" onclick="openNavModal()">Question 1 of 27 ▲</button>
+    <div class="bottom-right">
+      <button id="back-btn" onclick="stepQuestion(-1)">Back</button>
+      <button id="next-btn" class="primary" onclick="stepQuestion(1)">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- BREAK VIEW -->
+<div id="break-view" class="hidden">
+  <h2>10-Minute Break</h2>
+  <p style="color:var(--muted)">You’ve finished Section 1: Reading and Writing. Stretch and rest before Section 2: Math.</p>
+  <div id="break-timer">10:00</div>
+  <button class="primary" onclick="startNextAfterBreak()">Continue to Math Module 1 →</button>
+</div>
+
+<!-- RESULTS VIEW -->
+<div id="results-view" class="hidden">
+  <div class="brand">
+    <div>
+      <h1 id="res-title">Test Results</h1>
+      <p id="res-subtitle"></p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button onclick="retakeTest()">Retake Test</button>
+      <button class="primary" onclick="goHome()">All Mock Tests</button>
+    </div>
+  </div>
+  <div id="score-cards" class="score-cards"></div>
+  <h2 style="margin-bottom:10px">Score Tracker by Question Type</h2>
+  <table class="sat-table" id="cat-table"></table>
+  <h2 style="margin-top:32px;margin-bottom:6px">Question-by-Question Review</h2>
+  <div class="review-filters" id="review-filters"></div>
+  <div id="review-list"></div>
+</div>
+
+<!-- MODALS -->
+<div id="modal-overlay" class="overlay hidden" onclick="if(event.target===this)closeModal()">
+  <div id="modal-box" class="modal"></div>
+</div>
+
+<!-- DESMOS DRAWER -->
+<div id="desmos-panel" class="desmos-panel hidden">
+  <div class="desmos-head">
+    <span>Desmos SAT Graphing Calculator</span>
+    <div style="display:flex;gap:6px">
+      <a href="https://www.desmos.com/testing/cb-sat-ap/graphing" target="_blank" rel="noopener"><button style="padding:4px 8px;font-size:0.78rem">New Tab ↗</button></a>
+      <button style="padding:4px 8px;font-size:0.78rem" onclick="toggleDesmos()">✕</button>
+    </div>
+  </div>
+  <iframe id="desmos-frame" title="Desmos Calculator"></iframe>
+</div>
+
+<script>
+const state = {
+  test: null,
+  singleModuleOnly: false,
+  modIdx: 0,
+  qIdx: 0,
+  answers: {},
+  flagged: {},
+  eliminated: {},
+  elimMode: false,
+  timerSec: 0,
+  timerHidden: false,
+  timerInterval: null,
+  breakInterval: null,
+  reviewFilter: 'all',
+  reviewModule: 'all'
+};
+
+function kKey(modId, num) { return `${modId}:${num}`; }
+function storageKey(testId) { return `sat_mock_v1_${testId}`; }
+
+function saveProgress() {
+  if (!state.test) return;
+  localStorage.setItem(storageKey(state.test.id), JSON.stringify({
+    answers: state.answers, flagged: state.flagged, eliminated: state.eliminated
+  }));
+}
+
+function loadProgress(testId) {
+  try {
+    const raw = localStorage.getItem(storageKey(testId));
+    if (!raw) return;
+    const d = JSON.parse(raw);
+    state.answers = d.answers || {};
+    state.flagged = d.flagged || {};
+    state.eliminated = d.eliminated || {};
+  } catch {}
+}
+
+function toggleTheme() {
+  document.body.classList.toggle('light');
+  const isLight = document.body.classList.contains('light');
+  localStorage.setItem('sat_theme', isLight ? 'light' : 'dark');
+  document.getElementById('theme-btn-home').textContent = isLight ? 'Dark Mode' : 'Light Mode';
+  document.getElementById('theme-btn-exam').textContent = isLight ? 'Dark' : 'Light';
+}
+if (localStorage.getItem('sat_theme') === 'light') toggleTheme();
+
+function renderMath(el) {
+  if (!el) return;
+  if (window.renderMathInElement) {
+    renderMathInElement(el, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '$', right: '$', display: false }
+      ],
+      throwOnError: false
+    });
+  }
+}
+
+window.addEventListener('load', () => {
+  renderMath(document.getElementById('stage'));
+  renderMath(document.getElementById('review-list'));
+});
+
+document.addEventListener('keydown', e => {
+  if (document.getElementById('exam-view').classList.contains('hidden')) return;
+  if (!document.getElementById('modal-overlay').classList.contains('hidden')) {
+    if (e.key === 'Escape') closeModal();
+    return;
+  }
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === 'ArrowRight') stepQuestion(1);
+  if (e.key === 'ArrowLeft') stepQuestion(-1);
+});
+
+async function init() {
+  const params = new URLSearchParams(window.location.search);
+  const directId = params.get('t');
+  let tests = [];
+  try {
+    const res = await fetch('tests/index.json');
+    if (res.ok) tests = (await res.json()).tests || [];
+  } catch {}
+
+  if (directId) {
+    const found = tests.find(t => t.id === directId);
+    const file = found ? found.file : `tests/${directId}.json`;
+    try {
+      const r = await fetch(file);
+      if (r.ok) {
+        const data = await r.json();
+        startTest(data, 0, false);
+        return;
+      }
+    } catch {}
+  }
+
+  renderHome(tests);
+}
+
+function copyTestLink(id, btn) {
+  const url = `${window.location.origin}${window.location.pathname}?t=${encodeURIComponent(id)}`;
+  navigator.clipboard?.writeText(url).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = orig; }, 1400);
+  }).catch(() => prompt('Direct test link:', url));
+}
+
+function renderHome(tests) {
+  const list = document.getElementById('test-list');
+  if (!tests.length) {
+    list.innerHTML = `<div class="test-card"><div><h2>No remote tests detected</h2><div class="sub">Host this folder on GitHub Pages (or a local HTTP server), or use <strong>Load Local JSON</strong> below to open <code>tests/nov2026-int-a.json</code>.</div></div></div>`;
+    return;
+  }
+  list.innerHTML = tests.map(t => `
+    <div class="test-card">
+      <div style="flex:1;min-width:240px">
+        <h2>${t.title}</h2>
+        <div class="sub">${t.subtitle || ''}</div>
+        <div class="tags">${(t.tags || []).map(x => `<span class="tag">${x}</span>`).join('')}</div>
+        <div class="mod-quick">
+          <button onclick="loadAndStart('${t.file}', 0, true)">RW Mod 1</button>
+          <button onclick="loadAndStart('${t.file}', 1, true)">RW Mod 2</button>
+          <button onclick="loadAndStart('${t.file}', 2, true)">Math Mod 1</button>
+          <button onclick="loadAndStart('${t.file}', 3, true)">Math Mod 2</button>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="primary" onclick="loadAndStart('${t.file}', 0, false)">Start Full Test</button>
+        <button onclick="copyTestLink('${t.id}', this)" style="font-size:0.84rem">Copy ?t= Link</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+async function loadAndStart(file, modIdx, singleOnly) {
+  try {
+    const r = await fetch(file);
+    if (!r.ok) throw new Error('Failed to load ' + file);
+    const data = await r.json();
+    startTest(data, modIdx, singleOnly);
+  } catch (e) {
+    alert('Could not load ' + file + '. If opening index.html directly via file://, use "Load Local JSON" below.');
+  }
+}
+
+document.getElementById('local-json-input').addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(reader.result);
+      startTest(data, 0, false);
+    } catch { alert('Invalid JSON file.'); }
+  };
+  reader.readAsText(file);
+});
+
+function showView(id) {
+  ['home-view', 'exam-view', 'break-view', 'results-view'].forEach(v => {
+    document.getElementById(v).classList.toggle('hidden', v !== id);
+  });
+}
+
+function startTest(data, modIdx = 0, singleOnly = false) {
+  state.test = data;
+  state.singleModuleOnly = singleOnly;
+  state.answers = {};
+  state.flagged = {};
+  state.eliminated = {};
+  loadProgress(data.id);
+  document.getElementById('footer-test-name').textContent = data.title;
+  startModule(modIdx);
+}
+
+function startModule(modIdx) {
+  clearInterval(state.timerInterval);
+  clearInterval(state.breakInterval);
+  state.modIdx = modIdx;
+  state.qIdx = 0;
+  state.elimMode = false;
+  const mod = state.test.modules[modIdx];
+  state.timerSec = (mod.timeMinutes || 32) * 60;
+  document.getElementById('mod-title').textContent = mod.title;
+  const isMath = mod.section === 'Math';
+  document.getElementById('calc-btn').classList.toggle('hidden', !isMath);
+  document.getElementById('ref-btn').classList.toggle('hidden', !isMath);
+  document.getElementById('hl-btn').classList.toggle('hidden', isMath);
+  if (!isMath) document.getElementById('desmos-panel').classList.add('hidden');
+  showView('exam-view');
+  updateTimerUI();
+  state.timerInterval = setInterval(() => {
+    state.timerSec--;
+    updateTimerUI();
+    if (state.timerSec <= 0) {
+      clearInterval(state.timerInterval);
+      finishModule(true);
+    }
+  }, 1000);
+  renderQuestion();
+}
+
+function updateTimerUI() {
+  const el = document.getElementById('timer-display');
+  const m = Math.max(0, Math.floor(state.timerSec / 60));
+  const s = Math.max(0, state.timerSec % 60);
+  el.textContent = state.timerHidden ? '••:••' : `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  el.classList.toggle('low', !state.timerHidden && state.timerSec <= 300);
+}
+
+function toggleTimerVisibility() {
+  state.timerHidden = !state.timerHidden;
+  document.getElementById('timer-hide-btn').textContent = state.timerHidden ? 'Show' : 'Hide';
+  updateTimerUI();
+}
+
+function renderQuestion() {
+  const mod = state.test.modules[state.modIdx];
+  const q = mod.questions[state.qIdx];
+  const key = kKey(mod.id, q.num);
+  const userAns = state.answers[key] || '';
+  const isFlagged = !!state.flagged[key];
+  const elimMap = state.eliminated[key] || {};
+  const isRW = mod.section !== 'Math';
+
+  document.getElementById('nav-pill').textContent = `Question ${state.qIdx + 1} of ${mod.questions.length} ▲`;
+  document.getElementById('back-btn').disabled = state.qIdx === 0;
+  document.getElementById('next-btn').textContent = state.qIdx === mod.questions.length - 1 ? 'Review / Finish' : 'Next';
+
+  const qHeader = `
+    <div class="q-bar">
+      <div class="q-bar-left">
+        <span class="q-num-badge">${q.num}</span>
+        <button class="flag-btn ${isFlagged ? 'flagged' : ''}" onclick="toggleFlag()">${isFlagged ? '★ Marked' : '☆ Mark for Review'}</button>
+      </div>
+      ${q.type === 'mc' ? `<button class="elim-toggle ${state.elimMode ? 'active' : ''}" onclick="toggleElimMode()" title="Cross out choices">A̶B̶C̶</button>` : ''}
+    </div>
+  `;
+
+  let bodyHTML = '';
+  if (q.type === 'mc') {
+    const hasImgs = !!q.choiceImages;
+    bodyHTML = `<div class="choices ${hasImgs ? 'grid-2' : ''}">` + ['A','B','C','D'].map(L => {
+      const sel = userAns === L ? 'selected' : '';
+      const elim = elimMap[L] ? 'eliminated' : '';
+      const content = hasImgs
+        ? `<img class="choice-fig" src="${q.choiceImages[L]}" alt="Choice ${L}" />`
+        : `<span>${q.choices[L]}</span>`;
+      return `
+        <div class="choice-row">
+          <button class="choice-btn ${sel} ${elim}" onclick="selectChoice('${L}')">
+            <span class="choice-letter">${L}</span>
+            <div style="flex:1">${content}</div>
+          </button>
+          ${state.elimMode ? `<button class="elim-x" onclick="toggleElim('${L}')" title="Cross out ${L}">${elimMap[L] ? '↩' : '✕'}</button>` : ''}
+        </div>`;
+    }).join('') + `</div>`;
+  } else {
+    bodyHTML = `
+      <div class="spr-wrap">
+        <label style="display:block;font-weight:600;margin-bottom:8px">Student-Produced Response</label>
+        <input id="spr-input" class="spr-input" type="text" maxlength="8" value="${userAns.replace(/"/g,'&quot;')}" placeholder="Enter answer (e.g. 3/5 or 0.6)" oninput="setSpr(this.value)" />
+        <div class="spr-hint">Enter up to 5 characters for a positive answer or 6 for a negative answer. Use fractions (<code>3/5</code>) or decimals (<code>0.6</code>). No commas, %, or $.</div>
+      </div>`;
+  }
+
+  const stage = document.getElementById('stage');
+  if (isRW) {
+    stage.innerHTML = `
+      <div class="split">
+        <div class="pane pane-left" id="passage-pane">
+          ${q.image ? `<img class="q-fig" src="${q.image}" alt="Passage figure" />` : ''}
+          ${q.passage || ''}
+        </div>
+        <div class="pane">
+          ${qHeader}
+          <p class="q-prompt">${q.prompt}</p>
+          ${bodyHTML}
+        </div>
+      </div>`;
+  } else {
+    stage.innerHTML = `
+      <div class="single-stage">
+        <div class="single-inner">
+          ${qHeader}
+          ${q.image ? `<img class="q-fig" src="${q.image}" alt="Math figure" />` : ''}
+          <div class="q-prompt">${q.prompt}</div>
+          ${bodyHTML}
+        </div>
+      </div>`;
+  }
+  renderMath(stage);
+}
+
+function selectChoice(L) {
+  const mod = state.test.modules[state.modIdx];
+  const q = mod.questions[state.qIdx];
+  state.answers[kKey(mod.id, q.num)] = L;
+  saveProgress();
+  renderQuestion();
+}
+
+function setSpr(val) {
+  const mod = state.test.modules[state.modIdx];
+  const q = mod.questions[state.qIdx];
+  state.answers[kKey(mod.id, q.num)] = val.trim();
+  saveProgress();
+}
+
+function toggleFlag() {
+  const mod = state.test.modules[state.modIdx];
+  const q = mod.questions[state.qIdx];
+  const k = kKey(mod.id, q.num);
+  state.flagged[k] = !state.flagged[k];
+  saveProgress();
+  renderQuestion();
+}
+
+function toggleElimMode() { state.elimMode = !state.elimMode; renderQuestion(); }
+function toggleElim(L) {
+  const mod = state.test.modules[state.modIdx];
+  const q = mod.questions[state.qIdx];
+  const k = kKey(mod.id, q.num);
+  if (!state.eliminated[k]) state.eliminated[k] = {};
+  state.eliminated[k][L] = !state.eliminated[k][L];
+  saveProgress();
+  renderQuestion();
+}
+
+function highlightSelection() {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed) return;
+  const pane = document.getElementById('passage-pane');
+  if (!pane || !pane.contains(sel.anchorNode)) return;
+  try {
+    const range = sel.getRangeAt(0);
+    const mark = document.createElement('mark');
+    mark.title = 'Click to remove highlight';
+    mark.onclick = () => mark.replaceWith(...mark.childNodes);
+    range.surroundContents(mark);
+    sel.removeAllRanges();
+  } catch {}
+}
+
+function stepQuestion(delta) {
+  const mod = state.test.modules[state.modIdx];
+  const next = state.qIdx + delta;
+  if (next < 0) return;
+  if (next >= mod.questions.length) { openNavModal(true); return; }
+  state.qIdx = next;
+  renderQuestion();
+}
+
+function openNavModal() {
+  const mod = state.test.modules[state.modIdx];
+  const unanswered = mod.questions.filter(q => !state.answers[kKey(mod.id, q.num)]).length;
+  const cells = mod.questions.map((q, i) => {
+    const k = kKey(mod.id, q.num);
+    const ans = !!state.answers[k];
+    const fl = !!state.flagged[k];
+    const cur = i === state.qIdx;
+    return `<button class="nav-cell ${ans ? 'answered' : ''} ${cur ? 'current' : ''}" onclick="jumpTo(${i})">${q.num}${fl ? '<span class="dot"></span>' : ''}</button>`;
+  }).join('');
+  openModal(`
+    <div class="modal-head"><h3>${mod.title}</h3><button onclick="closeModal()">✕</button></div>
+    <p style="color:var(--muted);margin:0 0 10px;font-size:0.9rem">Solid blue = Answered · Dashed = Unanswered (${unanswered} left) · Yellow dot = Marked</p>
+    <div class="nav-grid">${cells}</div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px">
+      <button onclick="closeModal()">Continue Working</button>
+      <button class="primary" onclick="closeModal();finishModule(false)">${state.singleModuleOnly || state.modIdx === state.test.modules.length - 1 ? 'Submit & View Score' : 'Finish Module →'}</button>
+    </div>
+  `);
+}
+
+function jumpTo(i) { state.qIdx = i; closeModal(); renderQuestion(); }
+function openDirections() {
+  const mod = state.test.modules[state.modIdx];
+  openModal(`<div class="modal-head"><h3>Directions</h3><button onclick="closeModal()">✕</button></div><p style="line-height:1.7">${mod.directions}</p>`);
+}
+function openRefSheet() {
+  openModal(`<div class="modal-head"><h3>Math Reference Sheet</h3><button onclick="closeModal()">✕</button></div><img src="${state.test.referenceImage || 'images/reference_sheet.png'}" style="width:100%;border-radius:8px;background:#fff" alt="SAT Math Reference Sheet" />`, true);
+}
+function toggleDesmos() {
+  const panel = document.getElementById('desmos-panel');
+  const frame = document.getElementById('desmos-frame');
+  const opening = panel.classList.contains('hidden');
+  if (opening && !frame.src) frame.src = 'https://www.desmos.com/testing/cb-sat-ap/graphing';
+  panel.classList.toggle('hidden');
+}
+function openModal(html, wide = false) {
+  const box = document.getElementById('modal-box');
+  box.className = 'modal' + (wide ? ' wide' : '');
+  box.innerHTML = html;
+  document.getElementById('modal-overlay').classList.remove('hidden');
+}
+function closeModal() { document.getElementById('modal-overlay').classList.add('hidden'); }
+function confirmExit() {
+  if (confirm('Return to Home? Your answers are auto-saved in this browser.')) goHome();
+}
+function goHome() {
+  clearInterval(state.timerInterval);
+  clearInterval(state.breakInterval);
+  document.getElementById('desmos-panel').classList.add('hidden');
+  showView('home-view');
+}
+
+function finishModule(autoTimedOut) {
+  clearInterval(state.timerInterval);
+  const mod = state.test.modules[state.modIdx];
+  if (state.singleModuleOnly || state.modIdx >= state.test.modules.length - 1) {
+    showResults();
+    return;
+  }
+  if (mod.breakAfter) {
+    showView('break-view');
+    let sec = 600;
+    const upd = () => {
+      document.getElementById('break-timer').textContent = `${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`;
+    };
+    upd();
+    state.breakInterval = setInterval(() => {
+      sec--; upd();
+      if (sec <= 0) startNextAfterBreak();
+    }, 1000);
+  } else {
+    startModule(state.modIdx + 1);
+  }
+}
+
+function startNextAfterBreak() {
+  clearInterval(state.breakInterval);
+  startModule(state.modIdx + 1);
+}
+
+function parseNum(str) {
+  const s = String(str || '').trim().replace(/\s+/g, '');
+  if (!s) return NaN;
+  if (/^[+-]?\d+(\.\d+)?\/[+-]?\d+(\.\d+)?$/.test(s)) {
+    const [a, b] = s.split('/').map(Number);
+    return b === 0 ? NaN : a / b;
+  }
+  return Number(s);
+}
+
+function isCorrect(q, userAns) {
+  if (!userAns) return false;
+  if (q.type === 'mc') return userAns.toUpperCase() === String(q.answer).toUpperCase();
+  const norm = s => String(s).trim().replace(/\s+/g, '');
+  const u = norm(userAns);
+  const accepted = Array.isArray(q.answer) ? q.answer : [q.answer];
+  if (accepted.some(a => norm(a) === u)) return true;
+  const uNum = parseNum(u);
+  if (!Number.isNaN(uNum)) {
+    return accepted.some(a => {
+      const aNum = parseNum(a);
+      return !Number.isNaN(aNum) && Math.abs(uNum - aNum) < 0.0005;
+    });
+  }
+  return false;
+}
+
+function showResults() {
+  document.getElementById('desmos-panel').classList.add('hidden');
+  showView('results-view');
+  window.scrollTo(0, 0);
+  const mods = state.singleModuleOnly ? [state.test.modules[state.modIdx]] : state.test.modules;
+  document.getElementById('res-title').textContent = state.test.title;
+  document.getElementById('res-subtitle').textContent = state.singleModuleOnly ? mods[0].title : 'Full Practice Test · Raw Score & Question-Type Breakdown';
+
+  let totalRight = 0, totalQs = 0;
+  const catStats = {};
+  const cards = [];
+
+  mods.forEach(m => {
+    let mRight = 0;
+    m.questions.forEach(q => {
+      const ok = isCorrect(q, state.answers[kKey(m.id, q.num)]);
+      if (ok) { mRight++; totalRight++; }
+      totalQs++;
+      const cKey = `${m.section} · ${q.category}`;
+      if (!catStats[cKey]) catStats[cKey] = { sec: m.section, cat: q.category, right: 0, total: 0 };
+      catStats[cKey].total++;
+      if (ok) catStats[cKey].right++;
+    });
+    cards.push(`<div class="scard"><div class="lbl">${m.shortTitle}</div><div class="val">${mRight} / ${m.questions.length}</div></div>`);
+  });
+
+  const pct = totalQs ? Math.round((totalRight / totalQs) * 100) : 0;
+  cards.unshift(`<div class="scard"><div class="lbl">Total Raw Score</div><div class="val">${totalRight} / ${totalQs} <span style="font-size:1rem;color:var(--muted)">(${pct}%)</span></div></div>`);
+  document.getElementById('score-cards').innerHTML = cards.join('');
+
+  const rows = Object.values(catStats).map(c => {
+    const p = Math.round((c.right / c.total) * 100);
+    return `<tr><td>${c.sec}</td><td>${c.cat}</td><td>${c.right} / ${c.total}</td><td>${p}%</td><td><div class="cat-bar-bg"><div class="cat-bar-fill" style="width:${p}%"></div></div></td></tr>`;
+  }).join('');
+  document.getElementById('cat-table').innerHTML = `<thead><tr><th>Section</th><th>Question Type</th><th>Correct</th><th>%</th><th>Accuracy</th></tr></thead><tbody>${rows}</tbody>`;
+
+  state.reviewFilter = 'all';
+  state.reviewModule = 'all';
+  renderReview(mods);
+}
+
+function renderReview(mods) {
+  const fBar = document.getElementById('review-filters');
+  const filters = [['all','All Questions'], ['wrong','Incorrect / Skipped'], ['flagged','Marked for Review']];
+  fBar.innerHTML = filters.map(([id, lbl]) => `<button class="${state.reviewFilter===id?'active':''}" onclick="setRevFilter('${id}')">${lbl}</button>`).join('') +
+    (mods.length > 1 ? `<span style="width:12px"></span>` + [['all','All Modules'], ...mods.map(m=>[m.id,m.shortTitle])].map(([id,lbl]) => `<button class="${state.reviewModule===id?'active':''}" onclick="setRevMod('${id}')">${lbl}</button>`).join('') : '');
+
+  const out = [];
+  mods.forEach(m => {
+    if (state.reviewModule !== 'all' && m.id !== state.reviewModule) return;
+    m.questions.forEach(q => {
+      const k = kKey(m.id, q.num);
+      const u = state.answers[k] || '';
+      const ok = isCorrect(q, u);
+      const fl = !!state.flagged[k];
+      if (state.reviewFilter === 'wrong' && ok) return;
+      if (state.reviewFilter === 'flagged' && !fl) return;
+      const correctTxt = q.displayAnswer || (Array.isArray(q.answer) ? q.answer[0] : q.answer);
+      let choicesHtml = '';
+      if (q.type === 'mc') {
+        const hasImgs = !!q.choiceImages;
+        choicesHtml = `<div class="rev-choices ${hasImgs ? 'grid-2' : ''}">` + ['A','B','C','D'].map(L => {
+          const isKey = L === q.answer;
+          const isPickedWrong = u.toUpperCase() === L && !isKey;
+          const cls = isKey ? 'key' : (isPickedWrong ? 'picked-wrong' : '');
+          const inner = hasImgs ? `<img class="choice-fig" src="${q.choiceImages[L]}" style="max-height:170px" alt="Choice ${L}" />` : q.choices[L];
+          return `<div class="rev-ch ${cls}"><strong>${L}.</strong> ${inner}</div>`;
+        }).join('') + `</div>`;
+      }
+      out.push(`
+        <div class="rev-card ${ok ? 'ok' : 'wrong'}">
+          <div class="rev-meta">
+            <span><strong>${m.shortTitle} · Q${q.num}</strong> · ${q.category} · ${q.level}${fl ? ' · ★ Marked' : ''}</span>
+            <span class="${ok ? 'badge-ok' : 'badge-wrong'}">${ok ? '✓ Correct' : '✕ Incorrect'} (Yours: ${u || '—'} · Key: ${correctTxt})</span>
+          </div>
+          ${q.image ? `<img class="q-fig" src="${q.image}" style="max-height:240px" alt="Figure" />` : ''}
+          ${q.passage ? `<div style="margin-bottom:10px;opacity:0.92">${q.passage}</div>` : ''}
+          <div><strong>${q.prompt}</strong></div>
+          ${choicesHtml}
+          <div class="exp-box"><strong>Explanation:</strong> ${q.explanation}</div>
+        </div>
+      `);
+    });
+  });
+  const list = document.getElementById('review-list');
+  list.innerHTML = out.length ? out.join('') : `<p style="color:var(--muted)">No questions match this filter.</p>`;
+  renderMath(list);
+}
+
+function setRevFilter(f) {
+  state.reviewFilter = f;
+  renderReview(state.singleModuleOnly ? [state.test.modules[state.modIdx]] : state.test.modules);
+}
+function setRevMod(m) {
+  state.reviewModule = m;
+  renderReview(state.singleModuleOnly ? [state.test.modules[state.modIdx]] : state.test.modules);
+}
+function retakeTest() {
+  if (!confirm('Clear saved answers for this test and start over?')) return;
+  localStorage.removeItem(storageKey(state.test.id));
+  startTest(state.test, state.singleModuleOnly ? state.modIdx : 0, state.singleModuleOnly);
+}
+
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,1595 @@
+{
+  "id": "nov2026-int-a",
+  "title": "2026 November SAT Int-A (Standard 2)",
+  "subtitle": "Harder Module 2 Route · 98 Questions · 2 h 14 min",
+  "referenceImage": "images/reference_sheet.png",
+  "modules": [
+    {
+      "id": "rw1",
+      "section": "Reading and Writing",
+      "title": "Section 1, Module 1: Reading and Writing",
+      "shortTitle": "RW Module 1",
+      "timeMinutes": 32,
+      "directions": "The questions in this section address a number of important reading and writing skills. Each question includes one or more passages, which may include a table or graph. Read each passage and question carefully, and then choose the best answer to the question based on the passage(s). All questions in this section are multiple-choice with four answer choices.",
+      "questions": [
+        {
+          "num": 1,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Easy",
+          "passage": "<p class='intro'>The following text is adapted from the 1895 poem \"The Song My Paddle Sings\" by Emily Pauline Johnson (Tekahionwake).</p><div class='poem'>West wind blow from your prairie nest,<br>Blow from the mountains, blow from the west.<br>The sail is idle, the sailor too;<br>O! wind of the west, we wait for you.</div>",
+          "prompt": "As used in the text, what does the word \"idle\" most nearly mean?",
+          "choices": {
+            "A": "Frivolous",
+            "B": "Untrustworthy",
+            "C": "Unsupported",
+            "D": "Inactive"
+          },
+          "answer": "D",
+          "explanation": "The sail and the sailor are both waiting for wind that hasn't come, so neither is moving or working. \"Idle\" here means not in use, or inactive."
+        },
+        {
+          "num": 2,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Easy",
+          "passage": "<p>When researchers used a robot shaped like <em>Caudipteryx</em>—a flightless, omnivorous dinosaur with minuscule wings—to imitate flush-pursue foraging (a hunting strategy in which a predator flashes its wings), most nearby grasshoppers emerged from hiding. The researchers therefore hypothesized that very small wings without obvious utility may have ______ some early dinosaurs' ability to capture prey.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "deferred",
+            "B": "encompassed",
+            "C": "revitalized",
+            "D": "enhanced"
+          },
+          "answer": "D",
+          "explanation": "Grasshoppers came out of hiding when the robot flashed its tiny wings, so such wings could have helped, or \"enhanced,\" the dinosaurs' ability to catch prey."
+        },
+        {
+          "num": 3,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Medium",
+          "passage": "<p>The minor planet 1227 Geranium was named after the plant genus that includes cranesbills. But most minor planets are given only an identification number, largely due to there being over 500,000 such bodies known at present. So while the task of finding a unique name for each minor planet was ______ when few had been discovered, so many minor planets have since been discovered that the task has become nearly impossible.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "insurmountable",
+            "B": "ambiguous",
+            "C": "substantial",
+            "D": "feasible"
+          },
+          "answer": "D",
+          "explanation": "The contrast is with \"nearly impossible\" now that so many minor planets exist. When few had been discovered, naming each one was doable, or \"feasible.\""
+        },
+        {
+          "num": 4,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Medium",
+          "passage": "<p>Merging traditional Balinese dance and the retelling of the ancient epic poem <em>Ramayana</em>, the Balinese kecak dance (fire dance) was first performed in the 1930s. The ______ of the dance's distinct artistic elements produces performances that have captivated audiences worldwide.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "resurgence",
+            "B": "pretense",
+            "C": "disruption",
+            "D": "synthesis"
+          },
+          "answer": "D",
+          "explanation": "The kecak dance merges traditional dance with the retelling of an epic poem. Combining distinct elements into a whole is a \"synthesis.\""
+        },
+        {
+          "num": 5,
+          "type": "mc",
+          "category": "Text Structure and Purpose",
+          "level": "Easy",
+          "passage": "<p class='intro'>The following text is from Jerome K. Jerome's 1889 novel <em>Three Men in a Boat (To Say Nothing of the Dog)</em>. The narrator and two friends are taking a boat down the River Thames in England.</p><p>In a boat, I have always noticed that it is the fixed idea of each member of the crew that he is doing everything. <u>Harris's notion was, that it was he alone who had been working, and that both George and I had been imposing upon him.</u> George, on the other hand, ridiculed the idea of Harris's having done anything more than eat and sleep, and had a cast-iron opinion that it was he—George himself—who had done all the labour worth speaking of.</p>",
+          "prompt": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+          "choices": {
+            "A": "It indicates that Harris finds his experiences on the boat to be puzzling.",
+            "B": "It suggests that Harris is concentrating on helping the group overcome an obstacle.",
+            "C": "It offers Harris's belief as a specific example of a trend the narrator has observed while boating.",
+            "D": "It establishes Harris's feelings about the narrator's idea of how boat trips usually proceed."
+          },
+          "answer": "C",
+          "explanation": "The narrator first states a general pattern: on a boat, each crew member thinks he does everything. Harris's belief that he alone had been working is one specific example of that pattern."
+        },
+        {
+          "num": 6,
+          "type": "mc",
+          "category": "Text Structure and Purpose",
+          "level": "Medium",
+          "passage": "<p>Can artificial intelligence (AI) truly capture human consciousness? Louisa Hall's novel <em>Speak</em> pursues this inquiry by weaving together five stories across different centuries, from a Puritan woman's diary to an AI's confessions. These narratives reveal unexpected connections, suggesting that our drive to preserve human expression through technology stems from fear that without such mediation, our voices might be lost to time. Hall ultimately posits that AI represents not merely a technological achievement but the latest manifestation of an existential attempt to transcend mortality.</p>",
+          "prompt": "Which choice best describes the overall structure of the text?",
+          "choices": {
+            "A": "It begins with a question about the role of AI in society, explains how an author seeks to answer that question in a novel, and proposes that preserving human expression is more important than technological advancement.",
+            "B": "It introduces a novel's central question, describes how the author employs a specific narrative structure to investigate that question, and presents the author's conclusion about a broader human concern.",
+            "C": "It presents a provocative paradox, summarizes how a novel questions the assumptions underlying the paradox, and reframes the author's message as an argument about AI and human mortality.",
+            "D": "It poses a philosophical dilemma, outlines five storylines that explore this dilemma across different time periods, and reveals how these stories converge to challenge conventional views about technology."
+          },
+          "answer": "B",
+          "explanation": "The text opens with the novel's central question about AI and consciousness, explains that Hall weaves five stories across centuries to explore it, and ends with Hall's conclusion about humanity's attempt to transcend mortality."
+        },
+        {
+          "num": 7,
+          "type": "mc",
+          "category": "Text Structure and Purpose",
+          "level": "Hard",
+          "passage": "<p>Human taste receptors contain TRMP5 channels, which affect how sweet or bitter, among other flavors, things are. These channels are most active at high temperatures, conferring the greatest effect for food that is consumed hot. Conversely, for foods eaten cold (particularly below 59°F), these channels are less active and confer less flavor; thus, something like ice cream containing large amounts of sugar will taste as intended when eaten cold but may become cloyingly sweet once it melts.</p>",
+          "prompt": "Which choice best states the main purpose of the text?",
+          "choices": {
+            "A": "To indicate why some flavors are consistently more prominent than others across a range of temperatures",
+            "B": "To suggest changes to the formulations of some foods to account for the temperatures at which they are meant to be consumed",
+            "C": "To discuss how particular temperature-sensitive structures affect perceptions of flavor",
+            "D": "To explain how discoveries related to taste receptors might influence the temperatures at which foods are typically consumed"
+          },
+          "answer": "C",
+          "explanation": "The text explains how TRMP5 channels in taste receptors respond to temperature and how that changes the flavor we perceive, using melted ice cream as an example."
+        },
+        {
+          "num": 8,
+          "type": "mc",
+          "category": "Central Ideas and Details",
+          "level": "Easy",
+          "passage": "<p>Information from the Great Sunflower Project helps scientists address pollinator population-size declines caused by habitat loss. Participants monitor which pollinators visit specific plants and the frequency of those visits. Scientists then use this information to determine which plant species best support pollinators and identify where those plant species have declined. Without bees, butterflies, and other pollinators performing their vital role in plant reproduction and food production, ecosystems would suffer—making the conservation efforts informed by this citizen science project all the more important!</p>",
+          "prompt": "According to the text, why is the information collected by the Great Sunflower Project valuable?",
+          "choices": {
+            "A": "It helps gardeners learn how to grow larger sunflowers through better pollination.",
+            "B": "It helps scientists develop strategies for addressing pollinator habitat loss.",
+            "C": "It helps scientists determine which flowers produce the most honey when visited by bees.",
+            "D": "It helps project participants demonstrate that butterfly population sizes are growing faster than bee population sizes."
+          },
+          "answer": "B",
+          "explanation": "Scientists use the project's data to find which plants best support pollinators and where those plants have declined, which helps them address declines caused by habitat loss."
+        },
+        {
+          "num": 9,
+          "type": "mc",
+          "category": "Central Ideas and Details",
+          "level": "Medium",
+          "passage": "<p>Astronomers studying the Sun's quiet regions—areas thought to have little visible activity—recently observed frequent, small gas eruptions. Although individually minor, these eruptions occur nearly constantly. Observations from high-resolution satellites revealed that these small eruptions involve magnetic energy release, potentially contributing significantly to the overall heat of the Sun's corona (the outermost layer of its atmosphere). Astronomers are now trying to measure these events more precisely to better understand their role in the Sun's temperature dynamics.</p>",
+          "prompt": "Based on the text, why do astronomers think that eruptions in the Sun's quiet regions might be important?",
+          "choices": {
+            "A": "Given their frequency, the eruptions could have a substantial cumulative effect on the corona's temperature.",
+            "B": "Although they are small, the eruptions are so numerous that they might collectively emit enough gas to alter the corona's composition.",
+            "C": "Considering the rate at which they occur, the eruptions may be caused by magnetic energy release.",
+            "D": "Despite its small size, any given eruption releases enough magnetic energy to substantially raise the corona's temperature."
+          },
+          "answer": "A",
+          "explanation": "Each eruption is minor, but they happen nearly constantly and release magnetic energy that may add significantly to the corona's heat. Together, they could have a large cumulative effect on its temperature."
+        },
+        {
+          "num": 10,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Easy",
+          "passage": "<p><em>The Wonderful Wizard of Oz</em> is a 1900 novel by L. Frank Baum. In the novel, the narrator describes Dorothy's dog, Toto, as causing Dorothy to feel cheerful: ______</p>",
+          "prompt": "Which quotation from <em>The Wonderful Wizard of Oz</em> most effectively illustrates the claim?",
+          "choices": {
+            "A": "\"It was Toto that made Dorothy laugh, and saved her from growing as gray as her other surroundings.\"",
+            "B": "\"Toto had run into the crowd to bark at a kitten, and Dorothy at last found him. She picked him up and ran towards the balloon.\"",
+            "C": "\"Toto looked up into [Dorothy's] face with his little black eyes and wagged his tail to show he knew what she meant.\"",
+            "D": "\"Toto was not gray; he was a little black dog, with long silky hair and small black eyes that twinkled merrily on either side of his funny, wee nose.\""
+          },
+          "answer": "A",
+          "explanation": "The claim is that Toto makes Dorothy cheerful. Only this quotation shows Toto causing a positive feeling: he \"made Dorothy laugh\" and saved her from growing gray."
+        },
+        {
+          "num": 11,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Easy",
+          "passage": "<div class='table-title'>Impact of Four Key Industries on Oklahoma Economy in 2017</div><table class='sat-table'><thead><tr><th>Industry</th><th>Approximate total contribution by industry</th><th>Number of people employed by industry</th><th>Average contribution per employee by industry</th></tr></thead><tbody><tr><td>Health care</td><td>$13,727,300,000</td><td>193,514</td><td>$70,937</td></tr><tr><td>Tribal economic activity</td><td>$7,312,400,000</td><td>51,674</td><td>$141,510</td></tr><tr><td>Wholesale trade</td><td>$10,723,400,000</td><td>58,346</td><td>$183,790</td></tr><tr><td>Administration/waste</td><td>$5,830,600,000</td><td>96,964</td><td>$60,132</td></tr></tbody></table><p>The nearly forty tribes located in Oklahoma, including the Choctaw Nation and the Comanche Nation, operate numerous businesses and generate billions of dollars in revenue. A student in an economics class is researching the tribes' collective activity as a single industry. The student wants to compare that industry's contribution to Oklahoma's overall economy in 2017 with the contributions by three other industries in the state. Looking at the table, the student finds that tribal economic activity totaled over $7.3 billion, ranking it above ______</p>",
+          "prompt": "Which choice most effectively uses data from the table to complete the comparison?",
+          "choices": {
+            "A": "both administration/waste and wholesale trade but below health care.",
+            "B": "health care, wholesale trade, and administration/waste.",
+            "C": "administration/waste but below both health care and wholesale trade.",
+            "D": "administration/waste and nearly equal to health care and wholesale trade."
+          },
+          "answer": "C",
+          "explanation": "Tribal economic activity contributed about $7.3 billion. That is more than administration/waste ($5.8 billion) but less than health care ($13.7 billion) and wholesale trade ($10.7 billion)."
+        },
+        {
+          "num": 12,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Medium",
+          "passage": "<p>A film studies student is researching early 20th-century film serials, which consisted of individual episodes of a single long story that were shown weekly in theaters. <em>The Shadow of the Eagle</em> is a 1932 serial that, over its 12 episodes, kept its audience interested with the suspense and cliffhangers that are typical of the crime genre. The student, however, claims that ultimately audiences of the time preferred resolution and closure over ongoing tension.</p>",
+          "prompt": "Which finding, if true, would most directly support the student's claim?",
+          "choices": {
+            "A": "Audiences of the time considered <em>The Shadow of the Eagle</em> to belong to a genre other than the crime genre.",
+            "B": "The 12th episode of <em>The Shadow of the Eagle</em> was the most expensive episode of the series to produce.",
+            "C": "Modern critics generally regard the first episode as the best installment of <em>The Shadow of the Eagle</em>.",
+            "D": "The 12th episode of <em>The Shadow of the Eagle</em> was viewed by more people than was any previous episode in the series."
+          },
+          "answer": "D",
+          "explanation": "If audiences preferred resolution, the final, resolving episode should draw the most viewers. A 12th episode watched by more people than any earlier one supports the claim."
+        },
+        {
+          "num": 13,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Medium",
+          "passage": "<p>As of 2023, South Korea has 660 kilometers of high-speed rail lines in operation and 1,630 kilometers under construction; in Japan, 1,097 kilometers are in operation with 965 kilometers under construction. In contrast, the United States has a relatively low amount of high-speed rail for its size: only 735 kilometers of high-speed rail in operation and 1,789 kilometers under construction. Many US transportation experts argue that this should change, claiming that high-speed rail is more cost-effective than highway systems are.</p>",
+          "prompt": "Which finding, if true, would most directly support the US transportation experts' claim?",
+          "choices": {
+            "A": "In most locations in the US, increasing highway capacity is more expensive relative to the volume of traffic that can be accommodated than increasing high-speed rail capacity is.",
+            "B": "In much of the US, the existing rail infrastructure is so old that it would have to be replaced entirely in order to accommodate high-speed trains.",
+            "C": "Building successful high-speed rail infrastructure would require that the US government establish a fund to maintain the rail lines long-term.",
+            "D": "Unlike people in the United States, people in South Korea and Japan are less interested in traveling by highway than they are in traveling by high-speed rail."
+          },
+          "answer": "A",
+          "explanation": "The experts claim high-speed rail is more cost-effective than highways. Showing that adding highway capacity costs more per unit of traffic than adding rail capacity directly supports that claim."
+        },
+        {
+          "num": 14,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Hard",
+          "image": "images/rw1_q14.png",
+          "passage": "<p>Auxins are a class of hormones that influence plant growth, including leaf orientation (the tendency of leaves to be larger on one side of their long central axis than the other). University of California, Berkeley biologist Ciera Martinez and colleagues noted that in certain plants in which leaves grow in pairs, auxins will typically be concentrated in opposite sides of each leaf in the pair (e.g., on the left side of one leaf in the pair and the right side of the other). Accordingly, they hypothesized that paired leaves should tend to show opposite-side orientation, and they tested their hypothesis by examining paired leaves from several species of grapevines.</p>",
+          "prompt": "Which choice best describes data from the graph that support Martinez and colleagues' hypothesis?",
+          "choices": {
+            "A": "In the summer grape, Amur grape, and July grape, all the leaf pairs show opposite-side orientation.",
+            "B": "Although the exact ratio varies by species, the summer grape, Amur grape, and July grape all show more leaf pairs with opposite-side orientations than with same-side orientations.",
+            "C": "The number of leaf pairs showing opposite-side orientation is fairly high in the Amur grape, but not as high as it is in the July grape.",
+            "D": "Although the number of leaf pairs showing same-side orientation is fairly high in the July grape, it is much lower in both the summer grape and Amur grape."
+          },
+          "answer": "B",
+          "explanation": "The hypothesis predicts more opposite-side pairs. In the graph, each species has more opposite-side pairs than same-side pairs (about 200 vs. 100, 145 vs. 60, and 70 vs. 26), though the ratios differ."
+        },
+        {
+          "num": 15,
+          "type": "mc",
+          "category": "Inferences",
+          "level": "Medium",
+          "passage": "<p>The state of Maine has classified the smallmouth bass as an invasive species that could outcompete some of the state's native species. But researchers Alejandro Camacho and Jason McLachlan have pointed out that Earth's climate is changing in ways that challenge such classifications. Climate changes may cause animals to leave their current ranges and establish new ones. Climate changes may also create good habitats in areas where a species couldn't live previously. These observations suggest that ______</p>",
+          "prompt": "Which choice most logically completes the text?",
+          "choices": {
+            "A": "Maine was previously home to some smallmouth bass but they were outcompeted by invading species.",
+            "B": "even if Earth's climate doesn't change in the way scientists predict, the smallmouth bass will likely establish itself in Maine.",
+            "C": "Maine may come to find that categorizing the smallmouth bass as invasive no longer reflects environmental reality.",
+            "D": "it's useful at present for Maine to distinguish between invasive and native species in some instances but not in the case of the smallmouth bass."
+          },
+          "answer": "C",
+          "explanation": "Climate change can move animals into new ranges and create new habitats, which challenges fixed \"invasive\" labels. So Maine's label for the bass may stop matching reality."
+        },
+        {
+          "num": 16,
+          "type": "mc",
+          "category": "Form, Structure, and Sense",
+          "level": "Easy",
+          "passage": "<p>The Indus Valley civilization, which flourished in South Asia from around 2500 to 1900 BCE, was known for its advanced textile arts. Its people ______ tussah silk using a distinctive method that allowed the silk-producing moths to complete their life cycle and emerge from cocoons before the silk fibers were harvested.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "produce",
+            "B": "produced",
+            "C": "will produce",
+            "D": "are producing"
+          },
+          "answer": "B",
+          "explanation": "The text describes a civilization that flourished in the past (\"was known\"), so the verb needs the past tense: \"produced.\""
+        },
+        {
+          "num": 17,
+          "type": "mc",
+          "category": "Boundaries",
+          "level": "Easy",
+          "passage": "<p>In the nineteenth century, new machines dramatically improved the rate of production and overall quality of manufactured bricks. Steam-powered equipment could produce thousands of bricks hourly, transforming work that was once done entirely by hand. Due to their superior molding tools and more consistent pressing ______ machines enabled brickyards that adopted them to create stronger, more uniform products.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "techniques. These",
+            "B": "techniques, these",
+            "C": "techniques; these",
+            "D": "techniques—these"
+          },
+          "answer": "B",
+          "explanation": "\"Due to their superior molding tools and more consistent pressing techniques\" is an introductory phrase, not a complete sentence. A comma correctly joins it to the main clause \"these machines enabled...\""
+        },
+        {
+          "num": 18,
+          "type": "mc",
+          "category": "Form, Structure, and Sense",
+          "level": "Medium",
+          "passage": "<p>Inspired by the region's sandstone cliffs and variegated mesas, ______ from which she sources many of her dyes.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "D.Y. Begay's tapestries depict the landscape of her Navajo Tsélání homeland using rich, saturated colors,",
+            "B": "the landscape of D.Y. Begay's Navajo Tsélání homeland is depicted in rich, saturated colors in her tapestries,",
+            "C": "D.Y. Begay uses rich, saturated colors to depict the landscape of her Navajo Tsélání homeland in her tapestries,",
+            "D": "D.Y. Begay uses rich, saturated colors in her tapestries to depict the landscape of her Navajo Tsélání homeland,"
+          },
+          "answer": "D",
+          "explanation": "\"Inspired by the region's...mesas\" must describe the person who was inspired, D.Y. Begay, and \"from which she sources many of her dyes\" must come right after the word it describes, \"homeland.\""
+        },
+        {
+          "num": 19,
+          "type": "mc",
+          "category": "Form, Structure, and Sense",
+          "level": "Medium",
+          "passage": "<p>The traveling art installation <em>Mathemalchemy</em> is bringing together mathematicians and artists from across North America. This interdisciplinary approach—integrating mathematical knowledge with artistic disciplines like fiber arts and ceramics—______ invaluable, enabling the team to create an immersive installation that neither group could have developed alone.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "has proved",
+            "B": "have proved",
+            "C": "are proving",
+            "D": "proving"
+          },
+          "answer": "A",
+          "explanation": "The subject is the singular noun \"approach.\" The words between the dashes don't change it, so the verb must be singular: \"has proved.\""
+        },
+        {
+          "num": 20,
+          "type": "mc",
+          "category": "Boundaries",
+          "level": "Hard",
+          "passage": "<p>While the greater adjutant (<em>Leptoptilos dubius</em>) can be found in places like the Inner Gulf of Thailand and Hakaluki Haor in Bangladesh, more than 80 percent of this endangered stork species is found in Assam, India. There, wildlife ______ is on the front lines of conservation efforts to bring adjutants back from near extinction.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "biologist: Dr. Purnima Devi Barman",
+            "B": "biologist, Dr. Purnima Devi Barman,",
+            "C": "biologist Dr. Purnima Devi Barman",
+            "D": "biologist, Dr. Purnima Devi Barman"
+          },
+          "answer": "C",
+          "explanation": "\"Dr. Purnima Devi Barman\" identifies which wildlife biologist is meant, so it is essential information and takes no commas. The subject \"wildlife biologist Dr. Purnima Devi Barman\" then leads straight to \"is.\""
+        },
+        {
+          "num": 21,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Easy",
+          "passage": "<p>New Zealand ratified the Outer Space Treaty, an international agreement with over 100 signing nations that acts as the foundation for the laws of space, on January 27, 1967. Panama signed the treaty; ______ it has yet to officially ratify it.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "for example,",
+            "B": "specifically,",
+            "C": "similarly,",
+            "D": "however,"
+          },
+          "answer": "D",
+          "explanation": "New Zealand ratified the treaty, and Panama signed it but hasn't ratified it. \"However\" signals the contrast between signing and not ratifying."
+        },
+        {
+          "num": 22,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Easy",
+          "passage": "<p>In his exhibition <em>Mother Tongue</em> at Sundaram Tagore Gallery, Vietnamese American artist Kenny Nguyen employs innovative techniques to transform simple materials into complex visual experiences in his tapestries. ______ rather than applying paint directly to canvas in a conventional manner, Nguyen begins with diaphanous white silk that he tears into strips, soaks in colored streaks of paint, and then layers onto raw canvas to create mesmerizing wave formations.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "Consequently,",
+            "B": "Furthermore,",
+            "C": "Nevertheless,",
+            "D": "For instance,"
+          },
+          "answer": "D",
+          "explanation": "The first sentence says Nguyen uses innovative techniques. The second describes one such technique (tearing, soaking, and layering silk), so \"For instance\" fits."
+        },
+        {
+          "num": 23,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Medium",
+          "passage": "<p>The eruption of Shell Geyser in Yellowstone National Park is caused by a sequence of events. First, water seeps down through narrow channels in the bedrock. ______ magma heats the water and turns it into steam. Finally, that steam builds up enough pressure in the narrow channels to force the water above it to burst out of the ground.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "First of all,",
+            "B": "Next,",
+            "C": "On the contrary,",
+            "D": "Similarly,"
+          },
+          "answer": "B",
+          "explanation": "The text lists steps in order: \"First...,\" then the blank, then \"Finally....\" The middle step needs a sequence word: \"Next.\""
+        },
+        {
+          "num": 24,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Medium",
+          "passage": "<p>As part of a study, participants were asked to list animals they thought of as \"charismatic,\" which was defined as \"attractive, fascinating, or appealing.\" Researchers compiled the responses into a single list and found that the elephant and the brown bear both landed in the top twenty. ______ no animal outranked the tiger.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "Therefore,",
+            "B": "For example,",
+            "C": "Nevertheless,",
+            "D": "In other words,"
+          },
+          "answer": "C",
+          "explanation": "The elephant and brown bear ranked highly, yet the tiger still outranked every animal. \"Nevertheless\" signals that despite those strong rivals, the tiger came first."
+        },
+        {
+          "num": 25,
+          "type": "mc",
+          "category": "Rhetorical Synthesis",
+          "level": "Medium",
+          "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul class='notes-list'><li>Documentary TV programs in the slow TV genre consist of uninterrupted broadcasts of ordinary events in real time.</li><li><em>Hihna 247</em> is a Finnish slow TV program.</li><li>The 12-hour-long program documented a supermarket checkout aisle of the Prisma Kaari grocery store.</li><li>It first aired in 2017.</li><li>Slow TV has been called \"the world's most boring television.\"</li><li>American journalist Nathan Heller praises it, writing that \"it affords a visceral kind of armchair tourism.\"</li></ul>",
+          "prompt": "The student wants to use a quotation to refute the claim that slow TV programs are boring. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "choices": {
+            "A": "While some have praised slow TV for affording \"a visceral kind of armchair tourism,\" others have called it \"the world's most boring television.\"",
+            "B": "<em>Hihna 247</em> can afford a \"visceral kind of armchair tourism,\" as Heller puts it.",
+            "C": "Far from boring, slow TV programs can provide a \"visceral kind of armchair tourism,\" as Heller puts it, whereby viewers can experience a supermarket checkout in real time.",
+            "D": "With broadcasts of ordinary events, like supermarket checkouts, occurring in real time, slow TV just might be \"the world's most boring television.\""
+          },
+          "answer": "C",
+          "explanation": "The goal is to use a quotation to refute the claim that slow TV is boring. This choice opens with \"Far from boring\" and backs it with Heller's praise, \"a visceral kind of armchair tourism.\""
+        },
+        {
+          "num": 26,
+          "type": "mc",
+          "category": "Rhetorical Synthesis",
+          "level": "Medium",
+          "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul class='notes-list'><li>Most of the plant and bird species in Oahu, Hawaii, are non-native.</li><li>In a 2019 study, researchers wanted to know what role non-native birds play in dispersing plant seeds in Oahu.</li><li>Researchers catalogued plant seeds found in fecal samples from non-native birds.</li><li><em>Clermontia kakeana</em>, a flowering shrub, was one of fifteen native species catalogued.</li><li><em>Ardisia elliptica</em>, a tree, was one of twenty-nine non-native species catalogued.</li><li>Researchers concluded that non-native birds play a vital role in dispersing the seeds of native and non-native plants.</li></ul>",
+          "prompt": "The student wants to emphasize a difference between the two plants. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "choices": {
+            "A": "Though <em>Clermontia kakeana</em> and <em>Ardisia elliptica</em> can both be found in Oahu, Hawaii, only the former plant is native.",
+            "B": "Seeds from <em>Clermontia kakeana</em> and <em>Ardisia elliptica</em> plants were found in the fecal samples of non-native Hawaiian birds, according to a 2019 study.",
+            "C": "A 2019 study catalogued plant seeds found in bird fecal samples in Oahu, Hawaii, to determine what role non-native birds play in seed dispersal.",
+            "D": "Most plant species found in Oahu, Hawaii, like <em>Ardisia elliptica</em>, are non-native."
+          },
+          "answer": "A",
+          "explanation": "The goal is a difference between the two plants. The notes say Clermontia kakeana is native and Ardisia elliptica is non-native, and only this choice states that contrast."
+        },
+        {
+          "num": 27,
+          "type": "mc",
+          "category": "Rhetorical Synthesis",
+          "level": "Hard",
+          "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul class='notes-list'><li><em>Pamela</em> (1740), a novel by British writer Samuel Richardson, is widely regarded as the first bestseller in English fiction.</li><li>According to modern-day literary scholar James Grantham Turner, its popularity prompted \"a tidal wave of texts and objects, a riot of consumeristic exploitation; recent critics compare <em>Pamela</em> to modern industrial products like Superman or Minnie Mouse.\"</li><li>Turner: \"The <em>Pamela</em> craze...swept through eighteenth-century Europe and inspired emulation in virtually every medium.\"</li><li><em>Shamela</em> (1741) is a novel by British writer Henry Fielding.</li><li>It implicitly criticizes the immense popularity of <em>Pamela</em> by parodying the earlier novel's subject matter and style.</li></ul>",
+          "prompt": "The student wants to use a quotation to explain the relationship between the two novels. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "choices": {
+            "A": "Regarded as the first bestseller in English fiction, Fielding's <em>Shamela</em> was inspired by what Turner calls a \"<em>Pamela</em> craze...[that] swept through eighteenth-century Europe.\"",
+            "B": "Though part of the <em>Pamela</em>-inspired \"tidal wave of texts and objects\" described by Turner, Fielding's <em>Shamela</em> satirizes the earlier bestseller rather than emulating it.",
+            "C": "<em>Shamela</em> criticizes the subject matter and style of an earlier novel that Turner compares to \"modern industrial products like Superman or Minnie Mouse.\"",
+            "D": "According to Turner, \"a riot of consumeristic exploitation\" in eighteenth-century Europe led to the immense popularity of the novel <em>Shamela</em>."
+          },
+          "answer": "B",
+          "explanation": "The goal is to explain how the two novels relate, using a quotation. This choice quotes Turner's \"tidal wave of texts and objects\" and explains that Shamela belongs to it but satirizes Pamela rather than imitating it."
+        }
+      ]
+    },
+    {
+      "id": "rw2",
+      "section": "Reading and Writing",
+      "title": "Section 1, Module 2: Reading and Writing",
+      "shortTitle": "RW Module 2",
+      "timeMinutes": 32,
+      "breakAfter": true,
+      "directions": "The questions in this section address a number of important reading and writing skills. Each question includes one or more passages, which may include a table or graph. Read each passage and question carefully, and then choose the best answer to the question based on the passage(s).",
+      "questions": [
+        {
+          "num": 1,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Medium",
+          "passage": "<p>The use of electronic automotive diagnostic scanners has become widespread because they provide mechanics with immediate access to fault codes and system data, but these tools are not without limitations. Thus, most mechanics ______ their use of these scanners with traditional hands-on inspection methods.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "exchange",
+            "B": "confuse",
+            "C": "contradict",
+            "D": "supplement"
+          },
+          "answer": "D",
+          "explanation": "Scanners are useful but have limitations, so mechanics add traditional inspection to them. To add to something in order to complete it is to \"supplement\" it."
+        },
+        {
+          "num": 2,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Medium",
+          "passage": "<p>Some critics allege that current agricultural certification requirements and procedures, while uniform in application, are ______ in effect. The extensive paperwork requirements and high costs associated with certification can easily be absorbed by global agriculture companies with vast resources, whereas they can represent a significant burden for small farms.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "salutary",
+            "B": "inequitable",
+            "C": "negligible",
+            "D": "indeterminate"
+          },
+          "answer": "B",
+          "explanation": "The rules apply equally to everyone, yet large companies easily absorb the costs while small farms are burdened. The effect is unfair, or \"inequitable.\""
+        },
+        {
+          "num": 3,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Hard",
+          "passage": "<p class='intro'>The following text is adapted from Virginia Woolf's 1919 novel <em>Night and Day</em>. Katharine is the granddaughter of a celebrated poet.</p><p>[Katharine's] descent from [a celebrated poet] was no surprise to her, but matter for satisfaction, until, as the years wore on, certain drawbacks made themselves very manifest. Perhaps it is a little depressing to inherit not lands but an example of intellectual virtue; perhaps the conclusiveness of a great ancestor is a little discouraging to those who run the risk of comparison with him.</p>",
+          "prompt": "As used in the text, what does the word \"manifest\" most nearly mean?",
+          "choices": {
+            "A": "Complex",
+            "B": "Evident",
+            "C": "Anticipated",
+            "D": "Particular"
+          },
+          "answer": "B",
+          "explanation": "At first Katharine's descent brought only satisfaction, but over time its drawbacks \"made themselves very manifest,\" meaning clearly visible, or \"evident.\""
+        },
+        {
+          "num": 4,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Hard",
+          "passage": "<p>Studying sales and price data for 325 brands of cooking sauces, cat food, bath additives, and other consumer packaged goods, Koushyar Rajavi and colleagues found that pricing, though hardly ______ brand success, made a much less pronounced contribution to brand success than retail distribution breadth did.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "determinative of",
+            "B": "contingent on",
+            "C": "uncharacteristic of",
+            "D": "immaterial to"
+          },
+          "answer": "D",
+          "explanation": "Pricing contributed less than distribution breadth, but \"though hardly\" signals that pricing still mattered. Not unimportant means \"hardly immaterial to\" brand success."
+        },
+        {
+          "num": 5,
+          "type": "mc",
+          "category": "Words in Context",
+          "level": "Hard",
+          "passage": "<p>Difficulties of documenting nocturnal pollinator visits and a general focus on diurnal invertebrate pollinators, such as <em>Andrena dorsata</em>, have resulted in ______ of information on nocturnal moth pollination of plants such as <em>Rubus fruticosus</em> L. aggregate, but Max Anderson et al. have addressed this by utilizing infrared technology.</p>",
+          "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+          "choices": {
+            "A": "an aggregation",
+            "B": "a dearth",
+            "C": "a dissonance",
+            "D": "an abatement"
+          },
+          "answer": "B",
+          "explanation": "Moth visits are hard to document and researchers focus on daytime pollinators, so little information exists on nocturnal moth pollination. A lack is \"a dearth.\""
+        },
+        {
+          "num": 6,
+          "type": "mc",
+          "category": "Text Structure and Purpose",
+          "level": "Medium",
+          "passage": "<p>According to a study led by Claire Heeryung Kim, artifact emojis—pictorial symbols representing objects, such as a flower—generally elicit consumer skepticism when used in digital marketing messages. However, the effect was found to be moderated by the emojis' relevance to the message content: for instance, a pizza company's email about football and pizza prompted less skepticism when it included football and pizza symbols than when it included gift-box and speaker symbols. This suggests that, barring avoidance of artifact emojis altogether, marketers would benefit from selecting symbols based on their pertinence.</p>",
+          "prompt": "Which choice best describes the main purpose of the text?",
+          "choices": {
+            "A": "To explain that inconsistent use of artifact emojis across digital marketing communications undermines consumers' trust in and willingness to engage with a company",
+            "B": "To illustrate why artifact emojis typically prompt consumer skepticism when they are incorporated into digital marketing communications",
+            "C": "To present research findings about consumer responses to artifact emojis that point to a recommendation for more effective implementation in marketing messages",
+            "D": "To contrast two methodological approaches researchers used in a study to measure consumer responses to the inclusion of artifact emojis in different forms of marketing messages"
+          },
+          "answer": "C",
+          "explanation": "The text reports Kim's finding that relevant emojis reduce consumer skepticism, then draws a recommendation: marketers should choose emojis based on their pertinence."
+        },
+        {
+          "num": 7,
+          "type": "mc",
+          "category": "Cross-Text Connections",
+          "level": "Hard",
+          "passage": "<p><strong>Text 1</strong></p><p>The island of Grande Terre split from the former supercontinent Gondwana around 80 million years ago, carrying Gondwanan species from a variety of clades with it. The island was periodically submerged until 37 million years ago, but some researchers suggest that its current biota includes species from clades predating the split that took refuge on islands near Grande Terre during submergence events and then returned.</p><p><strong>Text 2</strong></p><p>Prashant Sharma and Gonzalo Giribet found that the crown age—the age of the most recent common ancestor of all species in the clade (i.e., the clade's founder)—of Grande Terre's clade of harvest spiders is 48.9 million years, which is among the oldest clade crown ages of species inhabiting the island today. Nearly all of Grande Terre's living species belong to clades that originated much more recently: for example, the crown age of the island's clade of winter's bark plants is 15.0 million years.</p>",
+          "prompt": "Based on the texts, the author of Text 2 would most likely agree with which statement about the \"Gondwanan species\" discussed in Text 1?",
+          "choices": {
+            "A": "Few if any of them were members of a clade that includes species currently inhabiting Grande Terre.",
+            "B": "Although most of them have living descendants on Grande Terre, the harvest spiders and winter's bark plants do not.",
+            "C": "Most of them began recolonizing Grande Terre from nearby islands around 15.0 million years ago.",
+            "D": "Clades to which they belong originated no earlier than 48.9 million years ago."
+          },
+          "answer": "A",
+          "explanation": "Text 2 says nearly all of Grande Terre's living species belong to clades far younger than the 80-million-year-old split. So few if any of the Gondwanan species belonged to clades with living members on the island."
+        },
+        {
+          "num": 8,
+          "type": "mc",
+          "category": "Central Ideas and Details",
+          "level": "Hard",
+          "passage": "<p>In her history of the US Civil Rights Movement, Tomiko Brown-Nagin notes that much of the NAACP's national agenda in the 1950s was shaped by the progressive ideas of the organization's New York-based lawyers, who litigated civil rights cases in federal courts on behalf of clients in distant locations, mostly in the South. Meanwhile, the efforts of NAACP branch leaders in the South, such as A.T. Walden in Atlanta, were made alongside community members, many of whom were business owners, educators, or health care workers. Like Walden, they tended to favor conservative social values and an approach to civil rights work suited to local circumstances.</p>",
+          "prompt": "What does the text most strongly suggest about the NAACP in the 1950s?",
+          "choices": {
+            "A": "The organization's national priorities were influenced by individuals who had less direct contact with the people they represented than did A.T. Walden and other local organizers.",
+            "B": "Unlike A.T. Walden and other Atlanta residents, who favored community-based efforts, the organization's staff in New York believed that federal courts offered the most effective route to securing civil rights.",
+            "C": "Local organizers realized that a unified strategy for the organization as a whole would have to take into account their approaches as well as those of the lawyers based in New York.",
+            "D": "Political disagreements among prominent community organizers negatively affected the organization's ability to undertake civil rights campaigns in Atlanta."
+          },
+          "answer": "A",
+          "explanation": "The national agenda was shaped by New York lawyers working for clients in distant places, while local leaders like Walden worked alongside community members. So national priorities came from people with less direct contact."
+        },
+        {
+          "num": 9,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Medium",
+          "passage": "<div class='table-title'>US Honey Bee Specimen Lineages and Haplotypes</div><table class='sat-table'><thead><tr><th>State</th><th>African lineage percentage</th><th>North Mediterranean lineage percentage</th><th>West Mediterranean lineage percentage</th><th>Known haplotypes</th></tr></thead><tbody><tr><td>Vermont</td><td>4.5</td><td>95.5</td><td>0</td><td>C1, C2j, C2c, C2d, C3</td></tr><tr><td>Louisiana</td><td>25</td><td>75</td><td>0</td><td>C1, C2j, C2c, C2d, C3, A1e</td></tr><tr><td>Oregon</td><td>0</td><td>100</td><td>0</td><td>C1, C2j, C2d</td></tr><tr><td>California</td><td>0</td><td>94.6</td><td>5.4</td><td>C1, C2j, C2d</td></tr></tbody></table><p>The ability of honey bee populations to tolerate disease, predation, and environmental changes, which is important given bees' crucial role in pollination, is supported by healthy genetic diversity in those populations. Mohamed Alburaki, Yanping Chen, and colleagues analyzed a large sample of honey bees (<em>Apis mellifera</em> L.) collected from most US states, assessing mitochondrial DNA markers to identify three maternal evolutionary lineages—North Mediterranean, West Mediterranean, and African—and the distinct haplotypes (inherited DNA variants) associated with each. A student asserts that if the data in the table are broadly representative, the researchers' findings suggest that ______</p>",
+          "prompt": "Which choice most effectively uses data from the table to complete the student's conclusion?",
+          "choices": {
+            "A": "US honey bee populations may be vulnerable to stressors because they are overwhelmingly dominated by a single lineage and there is extensive recurrence of the same haplotypes across locations.",
+            "B": "the genetic diversity of US honey bee populations has recently begun to increase because there are haplotypes recorded that are not yet ubiquitous across states.",
+            "C": "certain haplotypes are prevalent throughout US honey bee populations because they confer resistance to a broader range of stressors than haplotypes limited to regional populations do.",
+            "D": "even as lineages with minimal representation continue to diminish, the overall genetic diversity of US honey bee populations will remain stable or increase because of the distribution of haplotypes."
+          },
+          "answer": "A",
+          "explanation": "The North Mediterranean lineage dominates every state (75–100%), and the same haplotypes (C1, C2j, C2d) recur everywhere. That suggests low genetic diversity, which could leave populations vulnerable."
+        },
+        {
+          "num": 10,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Hard",
+          "passage": "<p>Variously, researchers have closely examined obsidian artifacts to understand ancient social and economic structures, as in Colin Renfrew's 1975 study, or to glean aspects of cultural identity, as in Marisa Lazzari and colleagues' 2009 study. Studies of the Malia archaeological site on the Mediterranean island of Crete have shown that significant changes to building styles—changes consistent with an influx of people from another culture elsewhere in the Mediterranean—occurred from the Middle Bronze Age to the Late Bronze Age. In a 2022 study, however, Tristan Carter and Vassilis Kilikoglou found that obsidian-object production methods at Malia stayed remarkably consistent during this architectural transition, which they interpret as indicative of local cultural continuity in the Middle and Late Bronze Ages.</p>",
+          "prompt": "Which finding, if true, would most directly weaken Carter and Kilikoglou's argument?",
+          "choices": {
+            "A": "The obsidian-object production method that was most common among other Mediterranean cultures during the Middle and Late Bronze Ages was more efficient than the method used at Malia.",
+            "B": "The obsidian used to produce objects at Malia was transported to Crete from the same source elsewhere in the Mediterranean throughout the Middle and Late Bronze Ages.",
+            "C": "Changes to buildings like those that occurred at Malia have not been linked to changes in obsidian-object production methods in other Mediterranean cultures during the Middle and Late Bronze Ages.",
+            "D": "The methods used to produce obsidian objects at Malia during the Middle and Late Bronze Ages were also used by some other Mediterranean cultures in the period."
+          },
+          "answer": "D",
+          "explanation": "Carter and Kilikoglou treat Malia's unchanged obsidian methods as a sign of local continuity. If the newcomers' cultures used the same methods, unchanged methods wouldn't show that the local culture continued."
+        },
+        {
+          "num": 11,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Hard",
+          "passage": "<p>Rafael Núñez and colleagues studied how members of the Yupno, an Indigenous group in Papua New Guinea, conceptualize time in both spoken language and gestures. The researchers recorded Yupno speakers explaining certain temporal words and phrases, such as <em>omo-ropmo bilak</em>, a past-oriented expression that translates to \"a couple of years ago,\" and coded each speaker's manual gestures. Previous research has found a tendency in many cultures to make temporal distinctions along imagined linear axes: for instance, English speakers often refer to the front/back axis to describe events in time. Some researchers believe this tendency is universal, but Núñez and colleagues claim this is not the case.</p>",
+          "prompt": "Which finding, if true, would most directly support Núñez and colleagues' claim?",
+          "choices": {
+            "A": "Yupno speakers were observed making temporal gestures both indoors and outdoors, though with greater frequency when indoors.",
+            "B": "Yupno speakers typically use their left hand to make temporal gestures regardless of whether the gestures are past oriented or future oriented.",
+            "C": "Future-oriented gestures used by Yupno speakers do not, on average, point in the opposite linear direction of past-oriented gestures.",
+            "D": "Some Yupno grammatical structures used when talking about time are also used in English."
+          },
+          "answer": "C",
+          "explanation": "Núñez's team claims the linear-axis tendency is not universal. If Yupno future-oriented and past-oriented gestures don't point in opposite directions along a line, the Yupno don't use a linear axis for time."
+        },
+        {
+          "num": 12,
+          "type": "mc",
+          "category": "Command of Evidence",
+          "level": "Hard",
+          "passage": "<p>Soil thawing in Alaska has been accelerating, potentially enabling increased carbon dioxide ($\\text{CO}_2$) absorption through greater productivity of Port Clarence Indian paintbrush (<em>Castilleja caudata</em>) plants and other vegetation, but also potentially enabling increased $\\text{CO}_2$ output through greater heterotrophic respiration ($\\text{CO}_2$ generated by the activity of soil microorganisms). Hydrologist Yonghong Yi and her colleagues modeled seasonal changes in net $\\text{CO}_2$ in Alaska in a landscape grid of 1 square kilometer ($\\text{km}^2$) cells and again in a grid of $10\\text{ km}^2$ cells, which are finer resolutions than most models of net $\\text{CO}_2$ have achieved. The researchers concluded that variations in the landscape may affect net $\\text{CO}_2$ in ways that most models are too coarse to capture.</p>",
+          "prompt": "Which finding from the researchers' study, if true, would most directly support the researchers' conclusion?",
+          "choices": {
+            "A": "When seasonal fluxes in average $\\text{CO}_2$ absorption and heterotrophic respiration were modeled using a grid of $1\\text{ km}^2$ cells, much more data were generated than when seasonal fluxes were modeled using a grid of $10\\text{ km}^2$ cells, though the two models reported identical net $\\text{CO}_2$.",
+            "B": "Higher average heterotrophic respiration rates were found for summer months than for winter months when modeled using either a grid of $1\\text{ km}^2$ cells or a grid of $10\\text{ km}^2$ cells.",
+            "C": "Lower average heterotrophic respiration rates were found for autumn months when modeled using a grid of $1\\text{ km}^2$ cells than when modeled using a grid of $10\\text{ km}^2$ cells.",
+            "D": "No correlations between seasonal variations in average heterotrophic respiration and $\\text{CO}_2$ absorption by <em>C. caudata</em> and other plant species were found when modeled using either a grid of $1\\text{ km}^2$ cells or a grid of $10\\text{ km}^2$ cells."
+          },
+          "answer": "C",
+          "explanation": "The researchers concluded that coarse models miss landscape effects. If the 1 km² grid gave different respiration rates than the 10 km² grid, the finer resolution captured detail the coarser one missed."
+        },
+        {
+          "num": 13,
+          "type": "mc",
+          "category": "Inferences",
+          "level": "Medium",
+          "passage": "<p>The manufacture of vessels using stoneware clays presents notable technical challenges compared with the making of earthenware vessels. While earthenware (which is relatively porous and fragile) is fired at temperatures between 950°C and 1,100°C, stoneware (which is dense and impervious to liquid) must be heated to around 1,300°C. The right kind of clay must be found for stoneware, and a kiln must be made that can heat the clay to the requisite temperature. While there is archaeological evidence of stoneware in China during periods that predate the historical record, European clay vessels were exclusively earthenware until the fourteenth century, when stoneware (and, subsequently, porcelain, another clay material) first appeared there. This suggests that ______</p>",
+          "prompt": "Which choice most logically completes the text?",
+          "choices": {
+            "A": "historical records regarding Europe are not sufficient to determine when stoneware first appeared there.",
+            "B": "earthenware first appeared in China sometime around the fourteenth century.",
+            "C": "kilns that could heat clay to 950°C did not appear in Europe until the fourteenth century.",
+            "D": "any clay vessels made in Europe before the fourteenth century were porous."
+          },
+          "answer": "D",
+          "explanation": "Stoneware requires about 1,300°C, and Europe had only earthenware until the fourteenth century. Earthenware is porous, so any earlier European clay vessels were porous."
+        },
+        {
+          "num": 14,
+          "type": "mc",
+          "category": "Inferences",
+          "level": "Hard",
+          "passage": "<p>Artificial intelligence (AI) technology is increasingly prevalent in online marketing, largely in the form of autonomously operating algorithms that make use of extensive collections of data about individuals' behavior to generate highly personalized advertisements in real time. In a recent survey of college students' attitudes toward AI marketing, researchers found that respondents expressed little concern about AI marketing technology in general but expressed a high degree of concern about the collection and use of personal data (be it their own or other people's). Since machine learning on immense troves of such data is intrinsic to the functionality of AI marketing tools, this discrepancy suggests that ______</p>",
+          "prompt": "Which choice most logically completes the text?",
+          "choices": {
+            "A": "respondents have little concern about the collection and use of personal data in the abstract but are uncomfortable with their own data being collected and used.",
+            "B": "respondents' attitudes toward AI marketing technology in general may be a result of the respondents having a limited understanding of how that technology works.",
+            "C": "the potential drawbacks of AI marketing technology influence respondents' attitudes more than do the potential benefits of that technology.",
+            "D": "the college students included in the survey may not be representative of the general population with regard to attitudes toward AI marketing technology."
+          },
+          "answer": "B",
+          "explanation": "AI marketing depends on personal data, yet respondents disliked data collection while unconcerned about AI marketing. That gap suggests they don't fully understand how the technology works."
+        },
+        {
+          "num": 15,
+          "type": "mc",
+          "category": "Inferences",
+          "level": "Hard",
+          "passage": "<p>Corinne Dale is among several scholars of medieval literature who have embraced ecocriticism, a methodology that examines the relationship between literature and the environment, often in the service of environmental advocacy. Dale argues, for instance, that early English riddles, whose speakers are nonhuman entities (e.g., animals, natural phenomena, etc.) recounting their interactions with humans, are especially ripe for ecocritical interpretations. Noting the vast cultural gulf that separates us from medieval people, however, other scholars caution that this methodology risks imposing on these texts modern values that would likely have been unthinkable to their creators. Ecocriticism of early English riddles seeking to effectively assuage this concern would thus need to ______</p>",
+          "prompt": "Which choice most logically completes the text?",
+          "choices": {
+            "A": "ensure that interpretations attributing an environmental ethic to the riddles can be corroborated by attitudes toward the natural world as they are reflected in other documents from the period.",
+            "B": "demonstrate that the riddles' presentation of the natural world from the perspective of nonhuman entities fundamentally differs from most depictions of nature found in other literary genres from the period.",
+            "C": "illustrate through close attention to the riddles' textual details that medieval attitudes toward the natural world were more heterogeneous than is commonly supposed.",
+            "D": "avoid prioritizing arguments positing that historical views of the natural world as they are conveyed in the riddles may be of particular relevance to the aims of modern environmental advocates."
+          },
+          "answer": "A",
+          "explanation": "Critics worry that ecocriticism imposes modern values on medieval texts. Ecocritics could address this by showing that other documents from the period reflect similar attitudes toward nature."
+        },
+        {
+          "num": 16,
+          "type": "mc",
+          "category": "Boundaries",
+          "level": "Medium",
+          "passage": "<p>The Nimatron, an electro-mechanical machine devised by physicist Edward Condon for an exhibit at the 1939–1940 World's Fair, was designed to play the mathematical game Nim against human opponents. Condon only later recognized potential applications for the machine's capacity to store digital ______ he viewed the Nimatron as merely an amusing novelty.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "information; at the time,",
+            "B": "information at the time,",
+            "C": "information, at the time,",
+            "D": "information, at the time"
+          },
+          "answer": "A",
+          "explanation": "Two independent clauses meet here: \"Condon only later recognized...information\" and \"at the time, he viewed....\" A semicolon separates them, and \"at the time\" goes with the second clause."
+        },
+        {
+          "num": 17,
+          "type": "mc",
+          "category": "Boundaries",
+          "level": "Medium",
+          "passage": "<p><em>The Facilitation in the Sciences of Revelation</em> is one of the hundreds of thousands of manuscripts that have survived from roughly the sixteenth century to the present ______ being passed down through private libraries in the city of Timbuktu, Mali. Many of these manuscripts can be found at the Attaher Mouaz Family Library.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "day by,",
+            "B": "day. By",
+            "C": "day by",
+            "D": "day; by"
+          },
+          "answer": "C",
+          "explanation": "\"By being passed down...\" tells how the manuscripts survived, so it connects directly to \"survived...to the present day\" with no punctuation."
+        },
+        {
+          "num": 18,
+          "type": "mc",
+          "category": "Boundaries",
+          "level": "Hard",
+          "passage": "<p>Arguing that the term is pejorative and historically inaccurate and that it homogenizes up to 5,000 years of diverse human cultures across the ______ explicitly reject referring to the earliest inhabitants of Puerto Rico as \"Pre-Arawak\"—a term that defines these peoples not by who they were but by who they were not.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "Caribbean, Pestle and colleagues",
+            "B": "Caribbean Pestle and colleagues,",
+            "C": "Caribbean, Pestle, and colleagues",
+            "D": "Caribbean, Pestle and colleagues,"
+          },
+          "answer": "A",
+          "explanation": "\"Arguing that...across the Caribbean\" is an introductory phrase that needs a comma before the subject. The subject \"Pestle and colleagues\" then takes no comma before the verb \"reject.\""
+        },
+        {
+          "num": 19,
+          "type": "mc",
+          "category": "Form, Structure, and Sense",
+          "level": "Hard",
+          "passage": "<p>Set in the Ottoman Empire in the 1500s, Orhan Pamuk's 1998 novel <em>My Name Is Red</em> shifts between the perspectives of no fewer than twenty-one different first-person narrators. Each one—including the color red; artists nicknamed Black, Butterfly, and Stork; and drawings of animals and objects—______ to the novel's complex portrayal of the nature of art.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "contribute",
+            "B": "contributing",
+            "C": "contributes",
+            "D": "are contributing"
+          },
+          "answer": "C",
+          "explanation": "The subject is the singular \"Each one.\" The list between the dashes doesn't change it, so the verb must be singular: \"contributes.\""
+        },
+        {
+          "num": 20,
+          "type": "mc",
+          "category": "Form, Structure, and Sense",
+          "level": "Hard",
+          "passage": "<p>To manage inventory and track asset movement, museums often equip artworks with radio frequency identification (RFID) tags, which contain information accessible only when the tags are scanned by RFID readers. An RFID tag ______ an internal power source that would enable autonomous transmission of information relies on an electromagnetic signal emitted by an RFID reader to power the data exchange.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "lacks",
+            "B": "lacking",
+            "C": "lacked",
+            "D": "can lack"
+          },
+          "answer": "B",
+          "explanation": "The sentence's main verb is \"relies.\" The blank begins a phrase describing the tag, so it needs a participle: \"An RFID tag lacking an internal power source...relies....\""
+        },
+        {
+          "num": 21,
+          "type": "mc",
+          "category": "Form, Structure, and Sense",
+          "level": "Hard",
+          "passage": "<p>St. Lucia and Iceland rank among the more than two dozen island countries worldwide that are, based on their relatively low populations, classified as microstates. Each one of these island nations—for reasons ranging from remote locations and restricted foreign markets to finite natural resources and reliance on imported goods—______ unique challenges in balancing national autonomy with international economic partnerships.</p>",
+          "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+          "choices": {
+            "A": "facing",
+            "B": "have faced",
+            "C": "faces",
+            "D": "face"
+          },
+          "answer": "C",
+          "explanation": "The subject is the singular \"Each one.\" The phrase between the dashes doesn't change it, so the verb must be singular and present tense: \"faces.\""
+        },
+        {
+          "num": 22,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Medium",
+          "passage": "<p>For several centuries after the birth of opera in sixteenth-century Florence, Italian remained the default language in which most opera scores were written. ______ opera singers today, such as the soprano Verónica Villarroel, encounter a wide range of Italian terms—from <em>con fuoco</em> (with fire) to <em>lentando</em> (at a decelerating tempo)—when following many eighteenth-century opera scores.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "Granted,",
+            "B": "Hence,",
+            "C": "Lastly,",
+            "D": "However,"
+          },
+          "answer": "B",
+          "explanation": "Italian was the default language of opera scores for centuries. As a result, singers today meet many Italian terms in those scores, so \"Hence\" fits."
+        },
+        {
+          "num": 23,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Medium",
+          "passage": "<p>If you could travel in a spaceship to Pandia, one of Jupiter's many moons, you'd find a moon with a prograde orbit. This means that Pandia orbits Jupiter in the same direction that Jupiter rotates on its axis. ______ at Isonoe, another Jovian moon, you'd find an example of a retrograde orbit, with the moon revolving around Jupiter in the opposite direction.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "For example,",
+            "B": "In other words,",
+            "C": "Specifically,",
+            "D": "Elsewhere,"
+          },
+          "answer": "D",
+          "explanation": "The text moves from Pandia, which has a prograde orbit, to a different moon, Isonoe, which has a retrograde orbit. \"Elsewhere\" signals the shift to another place."
+        },
+        {
+          "num": 24,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Hard",
+          "passage": "<p>Marine biologist Ruth Gates's hybridization of bleaching-resistant coral polyps was an effort to encourage the evolution of \"super-coral\" strains. ______ Gates's intervention exemplified a recent shift in priority for some researchers, from simply observing and analyzing the effects of coral bleaching to implementing strategies with the potential to improve survival rates within colonies.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "As such,",
+            "B": "However,",
+            "C": "For instance,",
+            "D": "In response,"
+          },
+          "answer": "A",
+          "explanation": "Gates tried to encourage \"super-coral\" strains, an active intervention. Because of that, her work illustrated the shift from observing bleaching to intervening, so \"As such\" fits."
+        },
+        {
+          "num": 25,
+          "type": "mc",
+          "category": "Transitions",
+          "level": "Hard",
+          "passage": "<p>Photonics expert Mo Li claims that because quasiparticles called excitons are charge neutral, they would resist energy scatter if used to transport data in circuits, greatly improving circuit efficiency. ______ in the absence of any other force, neutral excitons wouldn't move at all (because they'd resist the current's pull); knowing this, Li plans to use sound waves to move the excitons.</p>",
+          "prompt": "Which choice completes the text with the most logical transition?",
+          "choices": {
+            "A": "In addition,",
+            "B": "Granted,",
+            "C": "That is,",
+            "D": "For example,"
+          },
+          "answer": "B",
+          "explanation": "Li's claim highlights an advantage of neutral excitons. The next sentence concedes a drawback: in the absence of other forces, they wouldn't move. \"Granted\" introduces that concession."
+        },
+        {
+          "num": 26,
+          "type": "mc",
+          "category": "Rhetorical Synthesis",
+          "level": "Medium",
+          "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul class='notes-list'><li>Alexei Y. Smirnov is a Russian particle physicist.</li><li>Particle physicists study subatomic particles.</li><li>Neutrinos are some of the least understood subatomic particles.</li><li>Neutrinos were first discovered in the mid-twentieth century.</li><li>Smirnov is known for his research on neutrino oscillations.</li></ul>",
+          "prompt": "The student wants to provide an example of a particle physicist whose research focuses on neutrinos. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "choices": {
+            "A": "By studying neutrino oscillations—to name just one example—particle physicists can learn more about neutrinos.",
+            "B": "Neutrinos are a type of subatomic particle that particle physicists are still trying to understand.",
+            "C": "The research done on neutrino oscillations exemplifies the work particle physicists do to advance our understanding of subatomic particles.",
+            "D": "Particle physicist Alexei Y. Smirnov is known for his research on neutrino oscillations."
+          },
+          "answer": "D",
+          "explanation": "The goal is an example of a particle physicist whose research focuses on neutrinos. Only this choice names a specific physicist, Smirnov, and his neutrino research."
+        },
+        {
+          "num": 27,
+          "type": "mc",
+          "category": "Rhetorical Synthesis",
+          "level": "Hard",
+          "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul class='notes-list'><li>A 2022 study analyzed geotagged social media posts to assess the effect of parks on happiness in 25 US cities.</li><li>A happiness benefit for each city's parks was calculated based on the difference in frequencies of words associated with happiness for posts made in parks and posts made elsewhere.</li><li>13.1% of the 570,157 posts analyzed from Washington, DC, were made in parks.</li><li>Washington's park happiness benefit was greater than 0 but less than the all-city average of 0.10.</li><li>3.2% of the 194,777 posts analyzed from Jacksonville, Florida, were made in parks.</li><li>Jacksonville's park happiness benefit was greater than the all-city average.</li></ul>",
+          "prompt": "The student wants to indicate a difference in the geotagging data from Jacksonville and Washington. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+          "choices": {
+            "A": "Compared to Jacksonville, Washington had a greater percentage of posts made in parks.",
+            "B": "Based on 570,157 posts, the park happiness benefit of Washington was between 0 and 0.10.",
+            "C": "A relatively small percentage of the geotagged social media posts analyzed from Washington were made in parks; by comparison, Jacksonville's in-park posts showed an above-average happiness benefit.",
+            "D": "While Jacksonville's parks had a positive happiness benefit, this was not true of Washington's parks, the site of 13.1% of the city's posts."
+          },
+          "answer": "A",
+          "explanation": "The goal is a difference in the geotagging data. Washington had 13.1% of posts in parks and Jacksonville had 3.2%, so this choice states the difference directly."
+        }
+      ]
+    },
+    {
+      "id": "m1",
+      "section": "Math",
+      "title": "Section 2, Module 1: Math",
+      "shortTitle": "Math Module 1",
+      "timeMinutes": 35,
+      "directions": "The questions in this section address a number of important math skills. Use of a calculator is permitted for all questions. A reference sheet and Desmos calculator can be accessed throughout the test. For student-produced response questions, enter your answer as a fraction or decimal (up to 5 positive characters or 6 negative characters).",
+      "questions": [
+        {
+          "num": 1,
+          "type": "mc",
+          "category": "Geometry and Trigonometry",
+          "skill": "Area and volume",
+          "level": "Easy",
+          "prompt": "The lengths of two sides of a triangle are $6$ centimeters and $8$ centimeters. If the perimeter of the triangle is $18$ centimeters, what is the length, in centimeters, of the third side of this triangle?",
+          "choices": {
+            "A": "$2$",
+            "B": "$4$",
+            "C": "$14$",
+            "D": "$48$"
+          },
+          "answer": "B",
+          "explanation": "The perimeter is the sum of the three sides: $6 + 8 + s = 18$, so $s = 4$."
+        },
+        {
+          "num": 2,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+          "level": "Easy",
+          "prompt": "$$x = 6$$ $$y = x^2 + 2$$ The graphs of the given equations in the $xy$-plane intersect at the point $(x, y)$. What is the value of $y$?",
+          "choices": {
+            "A": "$-4$",
+            "B": "$4$",
+            "C": "$12$",
+            "D": "$38$"
+          },
+          "answer": "D",
+          "explanation": "Substitute $x = 6$ into the second equation: $y = 6^2 + 2 = 36 + 2 = 38$."
+        },
+        {
+          "num": 3,
+          "type": "spr",
+          "category": "Algebra",
+          "skill": "Systems of two linear equations in two variables",
+          "level": "Easy",
+          "prompt": "$$x + 7 = 8$$ $$2(x + 6) + y = 70$$ The solution to the given system of equations is $(x, y)$. What is the value of $y$?",
+          "answer": [
+            "56"
+          ],
+          "displayAnswer": "56",
+          "explanation": "From $x + 7 = 8$, $x = 1$. Then $2(1 + 6) + y = 70$, so $14 + y = 70$ and $y = 56$."
+        },
+        {
+          "num": 4,
+          "type": "mc",
+          "category": "Geometry and Trigonometry",
+          "skill": "Lines, angles, and triangles",
+          "level": "Easy",
+          "prompt": "In a right triangle, the measure of one of the acute angles is $36^\\circ$. What is the measure, in degrees, of the other acute angle?",
+          "choices": {
+            "A": "$36$",
+            "B": "$54$",
+            "C": "$72$",
+            "D": "$144$"
+          },
+          "answer": "B",
+          "explanation": "The acute angles of a right triangle sum to $90^\\circ$: $90 - 36 = 54$."
+        },
+        {
+          "num": 5,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear functions",
+          "level": "Easy",
+          "prompt": "The function $f$ defined by $f(t) = 11t + 9$ gives the estimated length, in inches, of a pothos plant $t$ months after Shruti purchased it. Which of the following is the best interpretation of $9$ in this context?",
+          "choices": {
+            "A": "The estimated length of the pothos plant was $9$ inches when Shruti purchased it.",
+            "B": "The pothos plant is expected to grow to a maximum length of $9$ inches.",
+            "C": "The pothos plant is expected to grow $9$ inches each month.",
+            "D": "Shruti will keep the pothos plant for $9$ months."
+          },
+          "answer": "A",
+          "explanation": "At $t = 0$ (when Shruti bought it), $f(0) = 9$. So $9$ is the plant's estimated length at purchase."
+        },
+        {
+          "num": 6,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Easy",
+          "prompt": "$$y = 35^x$$ Which table gives three values of $x$ and their corresponding values of $y$ for the given exponential equation?",
+          "choices": {
+            "A": "<table class='mini-table'><tr><th>$x$</th><th>$y$</th></tr><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>35</td></tr><tr><td>2</td><td>70</td></tr></table>",
+            "B": "<table class='mini-table'><tr><th>$x$</th><th>$y$</th></tr><tr><td>0</td><td>35</td></tr><tr><td>1</td><td>35</td></tr><tr><td>2</td><td>70</td></tr></table>",
+            "C": "<table class='mini-table'><tr><th>$x$</th><th>$y$</th></tr><tr><td>0</td><td>0</td></tr><tr><td>1</td><td>35</td></tr><tr><td>2</td><td>42,875</td></tr></table>",
+            "D": "<table class='mini-table'><tr><th>$x$</th><th>$y$</th></tr><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>35</td></tr><tr><td>2</td><td>1,225</td></tr></table>"
+          },
+          "answer": "D",
+          "explanation": "$35^0 = 1$, $35^1 = 35$, and $35^2 = 1{,}225$."
+        },
+        {
+          "num": 7,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Easy",
+          "prompt": "The function $f$ is defined by $f(x) = x^3 - 6x^2$. What is the value of $f(-2)$?",
+          "choices": {
+            "A": "$-32$",
+            "B": "$-16$",
+            "C": "$-8$",
+            "D": "$2$"
+          },
+          "answer": "A",
+          "explanation": "$f(-2) = (-2)^3 - 6(-2)^2 = -8 - 6(4) = -8 - 24 = -32$."
+        },
+        {
+          "num": 8,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Medium",
+          "prompt": "For the function $f$, the table shows four values of $x$ and their corresponding values of $f(x)$:<table class='sat-table compact'><thead><tr><th>$x$</th><th>$f(x)$</th></tr></thead><tbody><tr><td>1</td><td>2,000</td></tr><tr><td>2</td><td>1,400</td></tr><tr><td>3</td><td>980</td></tr><tr><td>4</td><td>686</td></tr></tbody></table>Which of the following could describe this function?",
+          "choices": {
+            "A": "Decreasing exponential",
+            "B": "Increasing exponential",
+            "C": "Decreasing linear",
+            "D": "Increasing linear"
+          },
+          "answer": "A",
+          "explanation": "Each value is $0.7$ times the one before ($1{,}400/2{,}000 = 980/1{,}400 = 686/980 = 0.7$). A constant ratio below $1$ means a decreasing exponential function."
+        },
+        {
+          "num": 9,
+          "type": "spr",
+          "category": "Algebra",
+          "skill": "Linear equations in one variable",
+          "level": "Medium",
+          "prompt": "If $\\dfrac{x - 8}{2} = 9$, what is the value of $x - 8$?",
+          "answer": [
+            "18"
+          ],
+          "displayAnswer": "18",
+          "explanation": "Multiply both sides by $2$: $x - 8 = 18$. There's no need to solve for $x$."
+        },
+        {
+          "num": 10,
+          "type": "spr",
+          "category": "Problem-Solving and Data Analysis",
+          "skill": "One-variable data: distributions and measures of center and spread",
+          "level": "Medium",
+          "prompt": "$$6,\\; 10,\\; 19,\\; 6,\\; 6,\\; 8,\\; 9,\\; 8$$ What is the median of the data set shown?",
+          "answer": [
+            "8"
+          ],
+          "displayAnswer": "8",
+          "explanation": "In order, the values are $6, 6, 6, 8, 8, 9, 10, 19$. The median is the mean of the 4th and 5th values: $\\dfrac{8 + 8}{2} = 8$."
+        },
+        {
+          "num": 11,
+          "type": "spr",
+          "category": "Advanced Math",
+          "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+          "level": "Medium",
+          "prompt": "$$-19x^2 - 18x + 1 = 0$$ What is the negative solution to the given equation?",
+          "answer": [
+            "-1"
+          ],
+          "displayAnswer": "-1",
+          "explanation": "Multiply by $-1$: $19x^2 + 18x - 1 = 0$, which factors as $(19x - 1)(x + 1) = 0$. The solutions are $\\frac{1}{19}$ and $-1$, so the negative solution is $-1$."
+        },
+        {
+          "num": 12,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear functions",
+          "level": "Medium",
+          "image": "images/m1_q12.png",
+          "prompt": "Mohammed drove his car on a straight road to a certain location. The graph models Mohammed's distance, in miles, from his home as a function of time, in hours. Which of the following could the model describe?",
+          "choices": {
+            "A": "Mohammed drove away from his home at a constant speed for $1$ hour, spent $4$ hours at the location, then continued to drive away from his home at a constant speed for $1$ hour.",
+            "B": "Mohammed drove away from his home at a constant speed for $1$ hour, spent $4$ hours at the location, then drove back to his home at a constant speed for $1$ hour.",
+            "C": "Mohammed drove away from his home at an increasing speed for $1$ hour, spent $4$ hours at the location, then drove back to his home at a decreasing speed for $1$ hour.",
+            "D": "Mohammed drove away from his home at an increasing speed for $1$ hour, drove at a constant speed for $4$ hours, then drove back to his home at a decreasing speed for $1$ hour."
+          },
+          "answer": "B",
+          "explanation": "The distance rises from $0$ to $20$ miles in $1$ hour (a straight segment, so constant speed), stays at $20$ from hour $1$ to hour $5$ (stopped at the location for $4$ hours), then falls back to $0$ in $1$ hour (constant speed back home)."
+        },
+        {
+          "num": 13,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear equations in one variable",
+          "level": "Medium",
+          "prompt": "The cost to rent a bus from Company X is $\\$950$ for the first $3$ hours and an additional $\\$50$ per hour for each hour after the first $3$ hours. If the total cost to rent the bus from Company X for $t$ hours, where $t > 3$, is $\\$1{,}200$, which equation represents this situation?",
+          "choices": {
+            "A": "$950(t - 3) + 50t = 1{,}200$",
+            "B": "$950(3t) + 50t = 1{,}200$",
+            "C": "$950 + 50(t - 3) = 1{,}200$",
+            "D": "$950 + 50(3t) = 1{,}200$"
+          },
+          "answer": "C",
+          "explanation": "The first $3$ hours cost $\\$950$. Each of the remaining $t - 3$ hours costs $\\$50$, so $950 + 50(t - 3) = 1{,}200$."
+        },
+        {
+          "num": 14,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear functions",
+          "level": "Medium",
+          "prompt": "For the linear function $f$, $f(1) = 633$ and $f(2) = 626$. Which of the following defines $f$?",
+          "choices": {
+            "A": "$f(x) = -7x + 640$",
+            "B": "$f(x) = 7x + 626$",
+            "C": "$f(x) = -\\dfrac{1}{7}x + \\dfrac{4{,}432}{7}$",
+            "D": "$f(x) = \\dfrac{1}{7}x + \\dfrac{4{,}430}{7}$"
+          },
+          "answer": "A",
+          "explanation": "The slope is $\\dfrac{626 - 633}{2 - 1} = -7$. Then $633 = -7(1) + b$ gives $b = 640$, so $f(x) = -7x + 640$."
+        },
+        {
+          "num": 15,
+          "type": "mc",
+          "category": "Problem-Solving and Data Analysis",
+          "skill": "Ratios, rates, proportional relationships, and units",
+          "level": "Medium",
+          "prompt": "A sample of ferrous sulfate has a mass of $9.65$ grams and a volume of $10.0$ cubic centimeters. What is the density of this sample, in grams per cubic centimeter?",
+          "choices": {
+            "A": "$96.5$",
+            "B": "$19.65$",
+            "C": "$10.65$",
+            "D": "$0.965$"
+          },
+          "answer": "D",
+          "explanation": "Density is mass divided by volume: $\\dfrac{9.65}{10.0} = 0.965$ grams per cubic centimeter."
+        },
+        {
+          "num": 16,
+          "type": "spr",
+          "category": "Advanced Math",
+          "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+          "level": "Hard",
+          "prompt": "If $x > 0$ and $(5x + 4)^2 - 14(5x + 4) + 49 = 0$, what is the value of $x$?",
+          "answer": [
+            "3/5",
+            ".6",
+            "0.6"
+          ],
+          "displayAnswer": "3/5 or 0.6",
+          "explanation": "Let $u = 5x + 4$. Then $u^2 - 14u + 49 = (u - 7)^2 = 0$, so $u = 7$. That gives $5x + 4 = 7$, so $x = \\dfrac{3}{5} = 0.6$."
+        },
+        {
+          "num": 17,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Systems of two linear equations in two variables",
+          "level": "Medium",
+          "prompt": "$$9x + y = 16$$ $$36x + 4y = 64$$ How many solutions does the given system of equations have?",
+          "choices": {
+            "A": "Exactly one",
+            "B": "Exactly two",
+            "C": "Infinitely many",
+            "D": "Zero"
+          },
+          "answer": "C",
+          "explanation": "Multiplying the first equation by $4$ gives $36x + 4y = 64$, which is the second equation. The two equations describe the same line, so there are infinitely many solutions."
+        },
+        {
+          "num": 18,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Hard",
+          "prompt": "For a polynomial function $f$, the graph of $y = f(x)$ in the $xy$-plane contains the points $(-5, 0)$, $(8, 0)$, $(0, 0)$, and $(4, 0)$. Which of the following must be a factor of $f(x)$?",
+          "choices": {
+            "A": "$x^2 - x - 20$",
+            "B": "$x^2 - 3x + 40$",
+            "C": "$x^2 - 12x - 32$",
+            "D": "$x^2 - 8x$"
+          },
+          "answer": "D",
+          "explanation": "The zeros are $-5$, $8$, $0$, and $4$, so $f(x)$ has factors $(x + 5)$, $(x - 8)$, $x$, and $(x - 4)$. The product $x(x - 8) = x^2 - 8x$ must therefore be a factor."
+        },
+        {
+          "num": 19,
+          "type": "spr",
+          "category": "Geometry and Trigonometry",
+          "skill": "Area and volume",
+          "level": "Hard",
+          "prompt": "A right square pyramid has a height of $12$ inches and a volume of $196$ cubic inches. What is the perimeter, in inches, of the base of this pyramid?",
+          "answer": [
+            "28"
+          ],
+          "displayAnswer": "28",
+          "explanation": "$V = \\dfrac{1}{3}s^2 h$, so $196 = \\dfrac{1}{3}s^2(12) = 4s^2$. Then $s^2 = 49$ and $s = 7$, so the perimeter is $4 \\cdot 7 = 28$."
+        },
+        {
+          "num": 20,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Hard",
+          "prompt": "The wood bison is the largest land animal in North America. An exponential model estimates that the population of wood bison in a certain area doubled from the end of $1994$ to the end of $1998$. The model also estimates that the population of wood bison in this area at the end of $1997$ was approximately $264$. Which equation best represents this model, where $P$ is the estimated population of wood bison in this area $t$ years after the end of $1994$ and $0 \\le t \\le 4$?",
+          "choices": {
+            "A": "$P = 157(2)^{\\frac{t}{4}}$",
+            "B": "$P = 157(2)^{4t}$",
+            "C": "$P = 264(2)^{\\frac{t}{4}}$",
+            "D": "$P = 264(2)^{4t}$"
+          },
+          "answer": "A",
+          "explanation": "Doubling every $4$ years gives $P = a(2)^{t/4}$. At the end of $1997$, $t = 3$: $264 = a(2)^{3/4}$, so $a = \\dfrac{264}{2^{0.75}} \\approx 157$."
+        },
+        {
+          "num": 21,
+          "type": "mc",
+          "category": "Geometry and Trigonometry",
+          "skill": "Circles",
+          "level": "Hard",
+          "prompt": "Which of the following equations, where $a$ is a constant less than $0$, represents a circle in the $xy$-plane that intersects the line $x = 8$ at exactly one point?",
+          "choices": {
+            "A": "$(x - a)^2 + (y - 8)^2 = 25$",
+            "B": "$(x - 8)^2 + (y - a)^2 = 25$",
+            "C": "$(x - 3)^2 + (y - 12a)^2 = 25$",
+            "D": "$(x - 12a)^2 + (y - 3)^2 = 25$"
+          },
+          "answer": "C",
+          "explanation": "A circle with radius $5$ touches the line $x = 8$ at exactly one point when its center is $5$ units from the line. In C, the center is $(3, 12a)$, and $8 - 3 = 5$."
+        },
+        {
+          "num": 22,
+          "type": "spr",
+          "category": "Problem-Solving and Data Analysis",
+          "skill": "Percentages",
+          "level": "Hard",
+          "prompt": "$693$ is $1{,}350\\%$ of the sum of the positive numbers $b$ and $c$, and $b$ is $54\\%$ of $c$. What is the value of $b$?",
+          "answer": [
+            "18"
+          ],
+          "displayAnswer": "18",
+          "explanation": "$693 = 13.5(b + c)$, so $b + c = \\dfrac{693}{13.5} = \\dfrac{154}{3}$. With $b = 0.54c$: $1.54c = \\dfrac{154}{3}$, so $c = \\dfrac{100}{3}$ and $b = 0.54 \\cdot \\dfrac{100}{3} = 18$."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "section": "Math",
+      "title": "Section 2, Module 2: Math",
+      "shortTitle": "Math Module 2",
+      "timeMinutes": 35,
+      "directions": "The questions in this section address a number of important math skills. Use of a calculator is permitted for all questions. A reference sheet and Desmos calculator can be accessed throughout the test.",
+      "questions": [
+        {
+          "num": 1,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear inequalities in one or two variables",
+          "level": "Medium",
+          "prompt": "Rebecca is collecting $50$-milliliter samples of river water and $10$-milliliter samples of lake water. She needs to collect a total of at least $910$ milliliters of river water and lake water, where the number of samples of lake water is twice the number of samples of river water. Which inequality represents this situation, where $x$ is the number of samples of river water that Rebecca needs to collect?",
+          "choices": {
+            "A": "$50(2x) + 10x \\le 910$",
+            "B": "$50(2x) + 10x \\ge 910$",
+            "C": "$50x + 10(2x) \\le 910$",
+            "D": "$50x + 10(2x) \\ge 910$"
+          },
+          "answer": "D",
+          "explanation": "With $x$ river samples, there are $2x$ lake samples. River water totals $50x$ mL and lake water $10(2x)$ mL, and \"at least $910$\" means $\\ge$: $50x + 10(2x) \\ge 910$."
+        },
+        {
+          "num": 2,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear functions",
+          "level": "Medium",
+          "prompt": "If $f(x) = x + 3$ and $g(x) = 3x$, what is the value of $5f(2) - g(2)$?",
+          "choices": {
+            "A": "$-1$",
+            "B": "$7$",
+            "C": "$15$",
+            "D": "$19$"
+          },
+          "answer": "D",
+          "explanation": "$f(2) = 5$ and $g(2) = 6$, so $5f(2) - g(2) = 25 - 6 = 19$."
+        },
+        {
+          "num": 3,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear inequalities in one or two variables",
+          "level": "Medium",
+          "prompt": "$$x + 4y > 3$$ Which shaded region represents the solutions to the given inequality?",
+          "choiceImages": {
+            "A": "images/m2_q3_A.png",
+            "B": "images/m2_q3_B.png",
+            "C": "images/m2_q3_C.png",
+            "D": "images/m2_q3_D.png"
+          },
+          "choices": {
+            "A": "",
+            "B": "",
+            "C": "",
+            "D": ""
+          },
+          "answer": "A",
+          "explanation": "The boundary is $y = \\dfrac{3 - x}{4}$, a dashed line through $(-5, 2)$, $(3, 0)$, and $(11, -2)$ because the inequality is strict. Test $(0, 10)$: $0 + 40 > 3$ is true, so shade above the line."
+        },
+        {
+          "num": 4,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear equations in two variables",
+          "level": "Medium",
+          "prompt": "There is a linear relationship between the amount of salt $x$, in grams, and the amount of water $y$, in liters, in a certain body of seawater. The table shows this relationship for three samples of this seawater.<table class='sat-table compact'><thead><tr><th>Amount of salt (grams)</th><th>Amount of water (liters)</th></tr></thead><tbody><tr><td>252</td><td>7</td></tr><tr><td>288</td><td>8</td></tr><tr><td>324</td><td>9</td></tr></tbody></table>Which equation represents this relationship?",
+          "choices": {
+            "A": "$y = \\dfrac{1}{72}x$",
+            "B": "$y = \\dfrac{1}{36}x$",
+            "C": "$y = 36x$",
+            "D": "$y = 72x$"
+          },
+          "answer": "B",
+          "explanation": "Each time salt increases by $36$ g, water increases by $1$ L, and $\\dfrac{7}{252} = \\dfrac{1}{36}$. So $y = \\dfrac{1}{36}x$."
+        },
+        {
+          "num": 5,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+          "level": "Medium",
+          "prompt": "$$(2x - 4)(x - 9)(x - 6) = 0$$ What is the sum of the solutions to the given equation?",
+          "choices": {
+            "A": "$-19$",
+            "B": "$-17$",
+            "C": "$17$",
+            "D": "$19$"
+          },
+          "answer": "C",
+          "explanation": "Set each factor equal to $0$: $x = 2$, $x = 9$, and $x = 6$. Their sum is $2 + 9 + 6 = 17$."
+        },
+        {
+          "num": 6,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Equivalent expressions",
+          "level": "Medium",
+          "prompt": "Function $f$ is defined as $f(x) = (3x - 5)^2$, and function $g$ is defined as $g(x) = 3(3x + 8)$. Which of the following is equivalent to $f(x) + g(x)$?",
+          "choices": {
+            "A": "$9x^2 - 21x + 1$",
+            "B": "$9x^2 - 21x + 49$",
+            "C": "$9x^2 + 39x + 1$",
+            "D": "$27x^2 - 6x + 49$"
+          },
+          "answer": "B",
+          "explanation": "$(3x - 5)^2 = 9x^2 - 30x + 25$ and $3(3x + 8) = 9x + 24$. Their sum is $9x^2 - 21x + 49$."
+        },
+        {
+          "num": 7,
+          "type": "spr",
+          "category": "Algebra",
+          "skill": "Linear equations in one variable",
+          "level": "Medium",
+          "prompt": "What value of $t$ is the solution to the equation $0.7t - 0.41 = 7(t - 0.001) + 1.3$?",
+          "answer": [
+            "-.2703",
+            "-0.270",
+            "-0.2703",
+            "-1703/6300"
+          ],
+          "displayAnswer": "-.2703 or -0.270",
+          "explanation": "$0.7t - 0.41 = 7t - 0.007 + 1.3$, so $-6.3t = 1.703$ and $t = -\\dfrac{1{,}703}{6{,}300} \\approx -0.27032$. Entered in at most $6$ characters (including the negative sign), that is $-.2703$ or $-0.270$."
+        },
+        {
+          "num": 8,
+          "type": "spr",
+          "category": "Algebra",
+          "skill": "Linear equations in two variables",
+          "level": "Medium",
+          "prompt": "In the $xy$-plane, line $\\ell$ passes through the point $(0, 0)$ and is parallel to the line represented by the equation $y = 6x + 3$. If line $\\ell$ also passes through the point $(5, d)$, what is the value of $d$?",
+          "answer": [
+            "30"
+          ],
+          "displayAnswer": "30",
+          "explanation": "Parallel lines have equal slopes, so line $\\ell$ is $y = 6x$ (since it passes through the origin). At $x = 5$, $d = 30$."
+        },
+        {
+          "num": 9,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+          "level": "Medium",
+          "prompt": "If $\\sqrt{x - 2} = 3$, what is the value of $(x - 2)$?",
+          "choices": {
+            "A": "$3$",
+            "B": "$7$",
+            "C": "$9$",
+            "D": "$18$"
+          },
+          "answer": "C",
+          "explanation": "Square both sides: $x - 2 = 9$. The question asks for $x - 2$, so the answer is $9$."
+        },
+        {
+          "num": 10,
+          "type": "mc",
+          "category": "Geometry and Trigonometry",
+          "skill": "Circles",
+          "level": "Medium",
+          "prompt": "The measure of an angle, in radians, is $(75)(2)\\pi$. What is the measure of the angle, in degrees?",
+          "choices": {
+            "A": "$(180)(75)(360)$",
+            "B": "$(75)(2)(360)$",
+            "C": "$(75)(360)$",
+            "D": "$\\left(\\dfrac{75}{2}\\right)(360)$"
+          },
+          "answer": "C",
+          "explanation": "Multiply radians by $\\dfrac{180}{\\pi}$: $(75)(2)\\pi \\cdot \\dfrac{180}{\\pi} = (75)(360)$."
+        },
+        {
+          "num": 11,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Hard",
+          "prompt": "The exponential function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(n) = p$ and the value of $f(n + 1)$ is $20\\%$ less than the value of $p$, where $n$ and $p$ are constants, what is the value of $b$?",
+          "choices": {
+            "A": "$0.20$",
+            "B": "$0.80$",
+            "C": "$1.20$",
+            "D": "$1.80$"
+          },
+          "answer": "B",
+          "explanation": "$f(n + 1) = f(n) \\cdot b$. Being $20\\%$ less than $p$ means $f(n + 1) = 0.8p$, so $b = 0.80$."
+        },
+        {
+          "num": 12,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Nonlinear functions",
+          "level": "Hard",
+          "prompt": "$$g(x) = \\dfrac{a - 16}{x^2} + 7$$ In the given function $g$, $a$ is a constant. The graph of function $g$ in the $xy$-plane, where $y = g(x)$, is translated $5$ units up and $6$ units to the left to produce the graph of $y = h(x)$. Which equation defines function $h$?",
+          "choices": {
+            "A": "$h(x) = \\dfrac{a - 16}{x^2 + 6} + 12$",
+            "B": "$h(x) = \\dfrac{a - 16}{x^2 - 6} + 12$",
+            "C": "$h(x) = \\dfrac{a - 16}{(x + 6)^2} + 12$",
+            "D": "$h(x) = \\dfrac{a - 16}{(x - 6)^2} + 12$"
+          },
+          "answer": "C",
+          "explanation": "Shifting $6$ units left replaces $x$ with $x + 6$, and shifting $5$ units up adds $5$: $h(x) = \\dfrac{a - 16}{(x + 6)^2} + 7 + 5 = \\dfrac{a - 16}{(x + 6)^2} + 12$."
+        },
+        {
+          "num": 13,
+          "type": "mc",
+          "category": "Geometry and Trigonometry",
+          "skill": "Lines, angles, and triangles",
+          "level": "Medium",
+          "prompt": "In triangle $PQR$, $PQ = 110$ and $QR = 112$. Which of the following could NOT be the length of $\\overline{PR}$?",
+          "choices": {
+            "A": "$2$",
+            "B": "$3$",
+            "C": "$110$",
+            "D": "$111$"
+          },
+          "answer": "A",
+          "explanation": "By the triangle inequality, $112 - 110 < PR < 112 + 110$, so $2 < PR < 222$. A length of exactly $2$ isn't possible."
+        },
+        {
+          "num": 14,
+          "type": "spr",
+          "category": "Geometry and Trigonometry",
+          "skill": "Area and volume",
+          "level": "Medium",
+          "prompt": "Trapezoid $ABCD$ is similar to trapezoid $PQRS$. The length of each side of trapezoid $PQRS$ is $5$ times the length of its corresponding side of trapezoid $ABCD$. The area of trapezoid $ABCD$ is $54$ square centimeters. What is the area, in square centimeters, of trapezoid $PQRS$?",
+          "answer": [
+            "1350"
+          ],
+          "displayAnswer": "1350",
+          "explanation": "If lengths scale by $5$, areas scale by $5^2 = 25$: $54 \\cdot 25 = 1{,}350$."
+        },
+        {
+          "num": 15,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Systems of two linear equations in two variables",
+          "level": "Medium",
+          "prompt": "$$3x + 9y = 10$$ $$rx + 18y = 20$$ In the given system of equations, $r$ is a constant. The system has infinitely many solutions. What is the value of $r$?",
+          "choices": {
+            "A": "$2$",
+            "B": "$3$",
+            "C": "$6$",
+            "D": "$9$"
+          },
+          "answer": "C",
+          "explanation": "For infinitely many solutions, the second equation must be a multiple of the first. Since $18 = 2 \\cdot 9$ and $20 = 2 \\cdot 10$, $r = 2 \\cdot 3 = 6$."
+        },
+        {
+          "num": 16,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear equations in two variables",
+          "level": "Hard",
+          "prompt": "Line $j$ in the $xy$-plane passes through the points $\\left(0, \\dfrac{9}{49}\\right)$ and $\\left(\\dfrac{98}{k}, -\\dfrac{6}{k} + \\dfrac{9}{49}\\right)$, where $k$ is a constant. What is the $x$-coordinate of the $x$-intercept of line $j$?",
+          "choices": {
+            "A": "$\\dfrac{3k}{98}$",
+            "B": "$6k$",
+            "C": "$\\dfrac{9}{49}$",
+            "D": "$3$"
+          },
+          "answer": "D",
+          "explanation": "Slope $m = \\dfrac{-6/k}{98/k} = -\\dfrac{6}{98} = -\\dfrac{3}{49}$, so $y = -\\dfrac{3}{49}x + \\dfrac{9}{49}$. Setting $y = 0$: $3x = 9$, so $x = 3$."
+        },
+        {
+          "num": 17,
+          "type": "mc",
+          "category": "Problem-Solving and Data Analysis",
+          "skill": "Probability and conditional probability",
+          "level": "Medium",
+          "prompt": "The table summarizes the distribution by direction and by speed of $65$ objects moving in three different directions.<table class='sat-table compact'><thead><tr><th></th><th>Less than 20 meters per second</th><th>20 to 30 meters per second</th><th>Greater than 30 meters per second</th><th>Total</th></tr></thead><tbody><tr><td>Direction A</td><td>6</td><td>4</td><td>5</td><td>15</td></tr><tr><td>Direction B</td><td>11</td><td>8</td><td>13</td><td>32</td></tr><tr><td>Direction C</td><td>9</td><td>2</td><td>7</td><td>18</td></tr><tr><td>Total</td><td>26</td><td>14</td><td>25</td><td>65</td></tr></tbody></table>One of these objects will be selected at random. What is the probability of selecting an object moving in direction B, given that the object has a speed of at most $30$ meters per second?",
+          "choices": {
+            "A": "$\\dfrac{13}{65}$",
+            "B": "$\\dfrac{13}{25}$",
+            "C": "$\\dfrac{19}{65}$",
+            "D": "$\\dfrac{19}{40}$"
+          },
+          "answer": "D",
+          "explanation": "\"At most $30$\" covers the first two speed columns: $26 + 14 = 40$ objects. Of those, $11 + 8 = 19$ are moving in direction B, so the probability is $\\dfrac{19}{40}$."
+        },
+        {
+          "num": 18,
+          "type": "mc",
+          "category": "Algebra",
+          "skill": "Linear functions",
+          "level": "Medium",
+          "prompt": "The cost of renting a piece of construction equipment for up to $10$ days is $\\$450$ for the first day and $\\$225$ for each additional day. Which of the following equations gives the cost $y$, in dollars, of renting the equipment for $x$ days, where $x$ is a positive integer and $x \\le 10$?",
+          "choices": {
+            "A": "$y = 450x + 225$",
+            "B": "$y = 225x + 225$",
+            "C": "$y = 450x - 225$",
+            "D": "$y = 225x + 450$"
+          },
+          "answer": "B",
+          "explanation": "Day $1$ costs $\\$450$ and each of the other $x - 1$ days costs $\\$225$: $y = 450 + 225(x - 1) = 225x + 225$."
+        },
+        {
+          "num": 19,
+          "type": "mc",
+          "category": "Advanced Math",
+          "skill": "Equivalent expressions",
+          "level": "Hard",
+          "prompt": "$$\\dfrac{49}{p} = \\dfrac{49}{q} - \\dfrac{49}{r} - \\dfrac{49}{s}$$ The given equation relates the positive variables $p$, $q$, $r$, and $s$. Which of the following is equivalent to $q$?",
+          "choices": {
+            "A": "$p + r + s$",
+            "B": "$49(p + r + s)$",
+            "C": "$\\dfrac{prs}{pr + ps + rs}$",
+            "D": "$\\dfrac{prs}{49p + 49r + 49s}$"
+          },
+          "answer": "C",
+          "explanation": "Divide by $49$: $\\dfrac{1}{q} = \\dfrac{1}{p} + \\dfrac{1}{r} + \\dfrac{1}{s} = \\dfrac{rs + ps + pr}{prs}$. Taking reciprocals gives $q = \\dfrac{prs}{pr + ps + rs}$."
+        },
+        {
+          "num": 20,
+          "type": "spr",
+          "category": "Advanced Math",
+          "skill": "Equivalent expressions",
+          "level": "Hard",
+          "prompt": "The expression $\\sqrt{446 + 42\\sqrt{5}}$ is equivalent to the expression $r + p^{\\frac{1}{2}}$, where $r$ and $p$ are positive integers. What is the value of $r + p$?",
+          "answer": [
+            "26"
+          ],
+          "displayAnswer": "26",
+          "explanation": "$(r + \\sqrt{p})^2 = r^2 + p + 2r\\sqrt{p} = 446 + 42\\sqrt{5}$. Matching terms gives $r\\sqrt{p} = 21\\sqrt{5}$ and $r^2 + p = 446$, so $r = 21$ and $p = 5$. Then $r + p = 26$."
+        },
+        {
+          "num": 21,
+          "type": "mc",
+          "category": "Problem-Solving and Data Analysis",
+          "skill": "Percentages",
+          "level": "Hard",
+          "prompt": "In $2022$, the population of American spadefoot toads in a monitored area was estimated to be $20\\%$ more than in $2021$, and in $2023$, the population was estimated to be $18\\%$ more than in $2022$. If the population of American spadefoot toads in this area was estimated to be $t$ times as much in $2021$ as in $2023$, which of the following is closest to the value of $t$?",
+          "choices": {
+            "A": "$0.706$",
+            "B": "$0.725$",
+            "C": "$1.380$",
+            "D": "$1.416$"
+          },
+          "answer": "A",
+          "explanation": "The $2023$ population is $1.20 \\times 1.18 = 1.416$ times the $2021$ population, so $t = \\dfrac{1}{1.416} \\approx 0.706$."
+        },
+        {
+          "num": 22,
+          "type": "spr",
+          "category": "Geometry and Trigonometry",
+          "skill": "Right triangles and trigonometry",
+          "level": "Hard",
+          "prompt": "In right triangle $XYZ$, angles $X$ and $Z$ are acute angles. Point $R$ lies on $\\overline{XZ}$ such that $\\overline{YR}$ is perpendicular to $\\overline{XZ}$. The measure of $\\angle XZY$ is $a^\\circ$, the measure of $\\angle XYR$ is $b^\\circ$, and the length of $\\overline{XY}$ is $13$. If $\\sin a^\\circ = \\dfrac{12}{13}$, what is the value of $\\tan b^\\circ$?",
+          "answer": [
+            "12/5",
+            "2.4"
+          ],
+          "displayAnswer": "12/5 or 2.4",
+          "explanation": "The right angle is at $Y$, so $\\angle X = 90^\\circ - a^\\circ$. In right triangle $XYR$, $\\angle XYR = 90^\\circ - \\angle X = a^\\circ$, so $b = a$. Since $\\sin a^\\circ = \\dfrac{12}{13}$, the legs are $12$ and $5$, and $\\tan b^\\circ = \\tan a^\\circ = \\dfrac{12}{5} = 2.4$."
+        }
+      ]
+    }
+  ]
+}

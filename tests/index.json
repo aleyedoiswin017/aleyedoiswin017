@@ -1,0 +1,15 @@
+{
+  "tests": [
+    {
+      "id": "nov2026-int-a",
+      "title": "2026 November SAT Int-A (Standard 2)",
+      "subtitle": "Harder Module 2 Route · 98 Questions · 2 h 14 min",
+      "file": "tests/nov2026-int-a.json",
+      "tags": [
+        "98 Qs",
+        "Harder M2",
+        "Full Explanations"
+      ]
+    }
+  ]
+}
