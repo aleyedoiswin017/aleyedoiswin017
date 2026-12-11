@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SAT Question Bank · Bluebook Practice</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+  :root {
+    --bg: #0b0d12;
+    --surface: #131620;
+    --surface-2: #1b202d;
+    --surface-3: #242b3c;
+    --border: #283044;
+    --text: #e8ecf5;
+    --muted: #939eb6;
+    --accent: #5282ff;
+    --accent-ink: #ffffff;
+    --good: #22c55e;
+    --bad: #ef4444;
+    --warn: #f59e0b;
+    --hl: rgba(250, 204, 21, 0.30);
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  body.light {
+    --bg: #f5f7fb;
+    --surface: #ffffff;
+    --surface-2: #eef2f8;
+    --surface-3: #e3e9f4;
+    --border: #d4dce9;
+    --text: #151926;
+    --muted: #5a657d;
+    --accent: #3665eb;
+    --accent-ink: #ffffff;
+    --hl: rgba(250, 204, 21, 0.45);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .view-enter { animation: fadeSlideUp 0.28s var(--ease) both; }
+  .hidden { display: none !important; }
+
+  button, select {
+    font: inherit;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 13px;
+    cursor: pointer;
+    transition: transform 0.16s var(--ease), background-color 0.2s var(--ease), border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+  }
+  button:hover:not(:disabled), select:hover { border-color: var(--accent); background: var(--surface-3); }
+  button:active:not(:disabled) { transform: scale(0.97); }
+  button:disabled { opacity: 0.42; cursor: not-allowed; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+  button.primary:hover:not(:disabled) { filter: brightness(1.06); background: var(--accent); }
+  button.ghost { background: transparent; border-color: transparent; }
+  button.ghost:hover:not(:disabled) { background: var(--surface-2); border-color: transparent; }
+  a.btn-link { text-decoration: none; display: inline-flex; align-items: center; }
+
+  /* Hub / Topic Browser */
+  #hub-view { max-width: 1040px; margin: 0 auto; padding: 36px 20px 110px; }
+  .hub-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+  .hub-top h1 { margin: 4px 0 6px; font-size: 1.85rem; letter-spacing: -0.025em; }
+  .hub-top p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .hub-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 15px 17px; }
+  .stat-card .lbl { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .stat-card .val { font-size: 1.55rem; font-weight: 800; margin-top: 4px; font-variant-numeric: tabular-nums; }
+
+  .filter-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 24px; display: flex; flex-direction: column; gap: 14px; }
+  .filter-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+  .pill-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .pill { font-size: 0.85rem; padding: 6px 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); }
+  .pill.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  .toggle-chip { display: inline-flex; align-items: center; gap: 7px; font-size: 0.85rem; color: var(--muted); cursor: pointer; user-select: none; padding: 6px 10px; border-radius: 9px; background: var(--surface-2); border: 1px solid var(--border); }
+  .toggle-chip input { accent-color: var(--accent); margin: 0; }
+  .filter-footer { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-top: 10px; border-top: 1px solid var(--border); }
+  .match-count { font-size: 0.92rem; color: var(--muted); }
+  .match-count strong { color: var(--text); }
+
+  .section-heading { font-size: 1.05rem; font-weight: 700; margin: 22px 0 12px; display: flex; align-items: center; justify-content: space-between; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr)); gap: 12px; }
+  .topic-card { background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; transition: border-color 0.2s var(--ease), transform 0.2s var(--ease); }
+  .topic-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .topic-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .topic-name { font-weight: 700; font-size: 0.98rem; line-height: 1.3; }
+  .topic-count { font-size: 0.78rem; padding: 3px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+  .topic-meta { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--muted); }
+  .bar-bg { height: 7px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--good); border-radius: 99px; transition: width 0.3s var(--ease); }
+  .topic-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 2px; }
+  .topic-foot button { font-size: 0.83rem; padding: 6px 11px; }
+
+  .local-bar { margin-top: 28px; padding: 16px 18px; border: 1px dashed var(--border); border-radius: 13px; background: var(--surface); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
+
+  /* Drill / Practice View */
+  #drill-view { display: flex; flex-direction: column; height: 100vh; }
+  .topbar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 10px 18px; background: var(--surface); border-bottom: 1px solid var(--border); gap: 10px; }
+  .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .drill-title { font-weight: 700; font-size: 0.94rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .timer-box { text-align: center; }
+  .timer-time { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .timer-sub { font-size: 0.72rem; color: var(--muted); }
+  .topbar-right { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+
+  .main-stage { flex: 1; overflow: hidden; display: flex; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; width: 100%; height: 100%; }
+  .pane { overflow-y: auto; padding: 26px 32px; line-height: 1.72; font-size: 1.02rem; }
+  .pane-left { border-right: 1px solid var(--border); font-family: Georgia, "Times New Roman", serif; }
+  .pane-left .intro { color: var(--muted); font-style: italic; margin-top: 0; }
+  .pane-left .poem { padding-left: 18px; border-left: 2px solid var(--border); margin: 16px 0; }
+  .pane-left mark { background: var(--hl); color: inherit; padding: 1px 2px; border-radius: 3px; cursor: pointer; }
+  .notes-list { padding-left: 20px; }
+  .notes-list li { margin-bottom: 8px; }
+  .single-stage { width: 100%; overflow-y: auto; padding: 26px 22px; }
+  .single-inner { max-width: 820px; margin: 0 auto; line-height: 1.68; font-size: 1.02rem; }
+
+  /* Tables & Figures */
+  .table-title { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-weight: 600; font-size: 0.92rem; margin-bottom: 8px; text-align: center; }
+  .sat-table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 0.88rem; }
+  .sat-table.compact { width: auto; margin: 14px auto; min-width: 240px; }
+  .sat-table th, .sat-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+  .sat-table th { background: var(--surface-2); font-weight: 600; }
+  .mini-table { border-collapse: collapse; font-size: 0.88rem; }
+  .mini-table th, .mini-table td { border: 1px solid var(--border); padding: 4px 12px; text-align: center; }
+  .q-fig { display: block; max-width: 100%; max-height: 360px; margin: 0 auto 18px; border-radius: 8px; background: #fff; padding: 8px; }
+  .choice-fig { display: block; max-width: 100%; max-height: 220px; border-radius: 6px; background: #fff; padding: 4px; }
+
+  /* Question Bar & Choices */
+  .q-bar { display: flex; align-items: center; justify-content: space-between; background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px; padding: 6px 12px; margin-bottom: 16px; gap: 10px; flex-wrap: wrap; }
+  .q-bar-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .q-num-badge { background: var(--text); color: var(--bg); font-weight: 800; min-width: 30px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 0.88rem; padding: 0 6px; }
+  .meta-chip { font-size: 0.78rem; padding: 3px 9px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
+  .meta-chip.easy { color: var(--good); }
+  .meta-chip.medium { color: var(--warn); }
+  .meta-chip.hard { color: var(--bad); }
+  .flag-btn.flagged { color: var(--warn); border-color: var(--warn); }
+  .elim-toggle.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .q-prompt { margin: 0 0 18px; }
+
+  .choices { display: grid; gap: 10px; }
+  .choices.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .choice-row { display: flex; align-items: stretch; gap: 8px; }
+  .choice-btn { flex: 1; display: flex; align-items: flex-start; gap: 12px; text-align: left; padding: 13px 15px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 11px; line-height: 1.5; }
+  .choice-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--surface); }
+  .choice-btn.selected { border-color: var(--accent); background: rgba(82, 130, 255, 0.14); }
+  .choice-btn.correct { border-color: var(--good); background: rgba(34, 197, 94, 0.14); }
+  .choice-btn.wrong { border-color: var(--bad); background: rgba(239, 68, 68, 0.14); }
+  .choice-btn.eliminated { opacity: 0.4; text-decoration: line-through; }
+  .choice-letter { flex-shrink: 0; width: 28px; height: 28px; border-radius: 999px; border: 1.5px solid var(--muted); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; margin-top: 1px; }
+  .choice-btn.selected .choice-letter { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .choice-btn.correct .choice-letter { background: var(--good); border-color: var(--good); color: #fff; }
+  .choice-btn.wrong .choice-letter { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .elim-x { width: 34px; padding: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--muted); }
+
+  .spr-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; max-width: 440px; }
+  .spr-input { width: 100%; font-size: 1.2rem; padding: 10px 14px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--bg); color: var(--text); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .spr-input:focus { outline: none; border-color: var(--accent); }
+  .spr-hint { font-size: 0.82rem; color: var(--muted); margin-top: 9px; line-height: 1.5; }
+
+  .action-strip { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .feedback-box { margin-top: 18px; padding: 15px 17px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); line-height: 1.62; font-size: 0.95rem; }
+  .feedback-box.ok { border-left: 4px solid var(--good); }
+  .feedback-box.bad { border-left: 4px solid var(--bad); }
+  .feedback-head { font-weight: 800; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .feedback-head.ok { color: var(--good); }
+  .feedback-head.bad { color: var(--bad); }
+
+  /* Footer */
+  .bottombar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 10px 18px; background: var(--surface); border-top: 1px solid var(--border); gap: 10px; }
+  .nav-pill { background: var(--text); color: var(--bg); font-weight: 700; padding: 9px 18px; border-radius: 10px; border: none; }
+  .bottom-right { display: flex; justify-content: flex-end; gap: 10px; }
+
+  /* Modals & Desmos */
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.65); display: flex; align-items: center; justify-content: center; z-index: 50; padding: 20px; }
+  .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; max-width: 700px; width: 100%; max-height: 86vh; overflow-y: auto; padding: 22px 24px; }
+  .modal.wide { max-width: 960px; }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .modal-head h3 { margin: 0; }
+  .nav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; margin: 14px 0; }
+  .nav-cell { position: relative; height: 42px; display: flex; align-items: center; justify-content: center; font-weight: 700; border-radius: 8px; background: var(--surface-2); border: 1.5px dashed var(--border); }
+  .nav-cell.ok { background: rgba(34,197,94,0.2); border-style: solid; border-color: var(--good); color: var(--good); }
+  .nav-cell.bad { background: rgba(239,68,68,0.2); border-style: solid; border-color: var(--bad); color: var(--bad); }
+  .nav-cell.current { outline: 2px solid var(--text); outline-offset: 2px; }
+  .nav-cell .dot { position: absolute; top: 3px; right: 4px; width: 7px; height: 7px; border-radius: 99px; background: var(--warn); }
+
+  .desmos-panel { position: fixed; right: 16px; bottom: 72px; width: min(560px, calc(100vw - 32px)); height: min(520px, calc(100vh - 150px)); background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,0.45); z-index: 45; display: flex; flex-direction: column; overflow: hidden; }
+  .desmos-head { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; background: var(--surface-2); border-bottom: 1px solid var(--border); font-size: 0.9rem; font-weight: 600; }
+  .desmos-panel iframe { flex: 1; border: none; background: #fff; }
+
+  @media (max-width: 860px) {
+    .split { grid-template-columns: 1fr; overflow-y: auto; }
+    .pane-left { border-right: none; border-bottom: 1px solid var(--border); }
+    .pane { overflow-y: visible; padding: 20px 18px; }
+    .choices.grid-2 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HUB / TOPIC BROWSER -->
+<div id="hub-view" class="view-enter">
+  <div class="hub-top">
+    <div>
+      <h1>SAT Question Bank · Bluebook Practice</h1>
+      <p>Targeted skill drills · Instant explanations · Randomized MCQ choices &amp; mastery tracking</p>
+    </div>
+    <div class="hub-actions">
+      <a class="btn-link" href="../"><button type="button">← Mock Tests</button></a>
+      <button id="theme-btn-hub" onclick="toggleTheme()">Light Mode</button>
+      <button onclick="resetProgress()" title="Reset saved attempts">Reset Progress</button>
+    </div>
+  </div>
+
+  <div id="stats-grid" class="stats-grid"></div>
+
+  <div class="filter-panel">
+    <div class="filter-row">
+      <div class="pill-group" id="sec-pills"></div>
+      <div class="pill-group" id="diff-pills"></div>
+    </div>
+    <div class="filter-row">
+      <div class="pill-group" id="status-pills"></div>
+      <div class="pill-group">
+        <label class="toggle-chip"><input type="checkbox" id="opt-shuffle" checked /> Shuffle order</label>
+        <label class="toggle-chip"><input type="checkbox" id="opt-rand-mcq" checked /> Randomize choices</label>
+      </div>
+    </div>
+    <div class="filter-footer">
+      <div class="match-count" id="match-count">Loading question bank…</div>
+      <button id="start-drill-btn" class="primary" onclick="startFilteredDrill()" disabled>Start Practice Set →</button>
+    </div>
+  </div>
+
+  <div id="topics-container"></div>
+
+  <div class="local-bar">
+    <span>Add extra questions or run offline: load any mock test or question bank <code>.json</code> file.</span>
+    <label>
+      <input type="file" id="local-json-input" accept=".json" class="hidden" />
+      <button type="button" onclick="document.getElementById('local-json-input').click()">+ Load JSON Bank</button>
+    </label>
+  </div>
+</div>
+
+<!-- DRILL / PRACTICE VIEW -->
+<div id="drill-view" class="hidden">
+  <div class="topbar">
+    <div class="topbar-left">
+      <button class="ghost" onclick="exitDrill()">← Question Bank</button>
+      <span id="drill-title" class="drill-title"></span>
+    </div>
+    <div class="timer-box">
+      <div id="stopwatch" class="timer-time">00:00</div>
+      <div class="timer-sub">Question Time</div>
+    </div>
+    <div class="topbar-right">
+      <button id="hl-btn" class="hidden" onclick="highlightSelection()" title="Select text in passage then click">Highlight</button>
+      <button id="calc-btn" class="hidden" onclick="toggleDesmos()">Calculator</button>
+      <button id="ref-btn" class="hidden" onclick="openRefSheet()">Reference</button>
+      <button id="theme-btn-drill" onclick="toggleTheme()">Light</button>
+    </div>
+  </div>
+
+  <div id="stage" class="main-stage"></div>
+
+  <div class="bottombar">
+    <div id="drill-source" style="font-size:0.84rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></div>
+    <button id="nav-pill" class="nav-pill" onclick="openNavModal()">Question 1 of 1 ▲</button>
+    <div class="bottom-right">
+      <button id="back-btn" onclick="stepQ(-1)">Back</button>
+      <button id="next-btn" class="primary" onclick="stepQ(1)">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div id="modal-overlay" class="overlay hidden" onclick="if(event.target===this)closeModal()">
+  <div id="modal-box" class="modal"></div>
+</div>
+
+<!-- DESMOS DRAWER -->
+<div id="desmos-panel" class="desmos-panel hidden">
+  <div class="desmos-head">
+    <span>Desmos SAT Graphing Calculator</span>
+    <div style="display:flex;gap:6px">
+      <a href="https://www.desmos.com/testing/cb-sat-ap/graphing" target="_blank" rel="noopener"><button style="padding:4px 8px;font-size:0.78rem">New Tab ↗</button></a>
+      <button style="padding:4px 8px;font-size:0.78rem" onclick="toggleDesmos()">✕</button>
+    </div>
+  </div>
+  <iframe id="desmos-frame" title="Desmos Calculator"></iframe>
+</div>
+
+<script>
+const STORAGE_KEY = 'sat_sqb_progress_v1';
+
+const app = {
+  allQuestions: [],
+  refImage: '../images/reference_sheet.png',
+  basePrefix: '../',
+  filters: { section: 'all', level: 'all', status: 'all' },
+  progress: {},     // qid -> { userAns, checked, correct, bookmarked, attempts }
+  queue: [],        // active drill questions (with per-session choiceMap if randomized)
+  qIdx: 0,
+  elimMode: false,
+  eliminated: {},   // qid -> { A: bool, ... }
+  qSeconds: 0,
+  stopwatchId: null,
+  drillLabel: ''
+};
+
+function loadSaved() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) app.progress = JSON.parse(raw) || {};
+  } catch {}
+}
+function saveProgress() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(app.progress)); } catch {}
+}
+function getRec(qid) {
+  if (!app.progress[qid]) app.progress[qid] = { userAns: '', checked: false, correct: false, bookmarked: false, attempts: 0 };
+  return app.progress[qid];
+}
+
+function toggleTheme() {
+  document.body.classList.toggle('light');
+  const isLight = document.body.classList.contains('light');
+  localStorage.setItem('sat_theme', isLight ? 'light' : 'dark');
+  document.getElementById('theme-btn-hub').textContent = isLight ? 'Dark Mode' : 'Light Mode';
+  document.getElementById('theme-btn-drill').textContent = isLight ? 'Dark' : 'Light';
+}
+if (localStorage.getItem('sat_theme') === 'light') toggleTheme();
+
+function renderMath(el) {
+  if (!el || !window.renderMathInElement) return;
+  renderMathInElement(el, {
+    delimiters: [
+      { left: '$$', right: '$$', display: true },
+      { left: '$', right: '$', display: false }
+    ],
+    throwOnError: false
+  });
+}
+window.addEventListener('load', () => renderMath(document.getElementById('stage')));
+
+function resolveAsset(path, prefix) {
+  if (!path) return '';
+  if (/^(https?:|data:|\/|\.\.\/)/.test(path)) return path;
+  return prefix + path;
+}
+
+function ingestData(data, sourceLabel, prefix) {
+  const existingIds = new Set(app.allQuestions.map(q => q.qid));
+  const added = [];
+  if (data && Array.isArray(data.modules)) {
+    if (data.referenceImage) app.refImage = resolveAsset(data.referenceImage, prefix);
+    const tid = data.id || sourceLabel || 'bank';
+    const tTitle = data.title || sourceLabel || 'SAT Bank';
+    data.modules.forEach(mod => {
+      (mod.questions || []).forEach(q => {
+        const qid = `${tid}:${mod.id}:${q.num}`;
+        if (existingIds.has(qid)) return;
+        existingIds.add(qid);
+        const clone = {
+          ...q,
+          qid,
+          section: mod.section || q.section || 'Reading and Writing',
+          moduleTitle: mod.shortTitle || mod.title || '',
+          testTitle: tTitle,
+          image: resolveAsset(q.image, prefix)
+        };
+        if (q.choiceImages) {
+          clone.choiceImages = {};
+          for (const [k, v] of Object.entries(q.choiceImages)) {
+            clone.choiceImages[k] = resolveAsset(v, prefix);
+          }
+        }
+        added.push(clone);
+      });
+    });
+  } else if (Array.isArray(data) || (data && Array.isArray(data.questions))) {
+    const arr = Array.isArray(data) ? data : data.questions;
+    arr.forEach((q, idx) => {
+      const qid = q.qid || q.id || `${sourceLabel || 'custom'}:${idx + 1}`;
+      if (existingIds.has(qid)) return;
+      existingIds.add(qid);
+      added.push({
+        ...q,
+        qid,
+        num: q.num || idx + 1,
+        section: q.section || 'Reading and Writing',
+        category: q.category || 'General',
+        level: q.level || 'Medium',
+        testTitle: q.testTitle || sourceLabel || 'Custom Bank',
+        image: resolveAsset(q.image, prefix)
+      });
+    });
+  }
+  app.allQuestions.push(...added);
+  return added.length;
+}
+
+async function autoLoadBanks() {
+  loadSaved();
+  const candidates = [
+    { manifest: '../tests/index.json', prefix: '../' },
+    { manifest: 'tests/index.json', prefix: '' }
+  ];
+  for (const c of candidates) {
+    try {
+      const r = await fetch(c.manifest);
+      if (!r.ok) continue;
+      app.basePrefix = c.prefix;
+      const manifest = await r.json();
+      const tests = manifest.tests || [];
+      for (const t of tests) {
+        try {
+          const tr = await fetch(c.prefix + t.file);
+          if (tr.ok) {
+            const tData = await tr.json();
+            ingestData(tData, t.title || t.id, c.prefix);
+          }
+        } catch {}
+      }
+      if (app.allQuestions.length) break;
+    } catch {}
+  }
+  renderHub();
+}
+
+document.getElementById('local-json-input').addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(reader.result);
+      const n = ingestData(data, file.name.replace(/\.json$/i, ''), app.basePrefix);
+      alert(n ? `Loaded ${n} new questions.` : 'No new questions found (or already loaded).');
+      renderHub();
+    } catch { alert('Invalid JSON file.'); }
+  };
+  reader.readAsText(file);
+  e.target.value = '';
+});
+
+function matchesFilter(q, overrideCategory = null, overrideSection = null) {
+  const rec = app.progress[q.qid];
+  const sec = overrideSection || app.filters.section;
+  if (sec !== 'all' && q.section !== sec) return false;
+  if (overrideCategory && q.category !== overrideCategory) return false;
+  if (app.filters.level !== 'all' && (q.level || '').toLowerCase() !== app.filters.level) return false;
+  const st = app.filters.status;
+  if (st === 'unanswered' && rec && rec.checked) return false;
+  if (st === 'incorrect' && (!rec || !rec.checked || rec.correct)) return false;
+  if (st === 'bookmarked' && (!rec || !rec.bookmarked)) return false;
+  return true;
+}
+
+function renderHub() {
+  const total = app.allQuestions.length;
+  let solved = 0, right = 0, bookmarked = 0;
+  app.allQuestions.forEach(q => {
+    const r = app.progress[q.qid];
+    if (!r) return;
+    if (r.checked) { solved++; if (r.correct) right++; }
+    if (r.bookmarked) bookmarked++;
+  });
+  const acc = solved ? Math.round((right / solved) * 100) + '%' : '—';
+
+  document.getElementById('stats-grid').innerHTML = `
+    <div class="stat-card"><div class="lbl">Bank Size</div><div class="val">${total}</div></div>
+    <div class="stat-card"><div class="lbl">Solved</div><div class="val">${solved} / ${total}</div></div>
+    <div class="stat-card"><div class="lbl">Accuracy</div><div class="val">${acc}</div></div>
+    <div class="stat-card"><div class="lbl">Bookmarked</div><div class="val">${bookmarked}</div></div>
+  `;
+
+  const secOpts = [['all', 'All Sections'], ['Reading and Writing', 'Reading & Writing'], ['Math', 'Math']];
+  document.getElementById('sec-pills').innerHTML = secOpts.map(([id, lbl]) =>
+    `<button class="pill ${app.filters.section === id ? 'active' : ''}" onclick="setFilter('section','${id}')">${lbl}</button>`
+  ).join('');
+
+  const diffOpts = [['all', 'All Levels'], ['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']];
+  document.getElementById('diff-pills').innerHTML = diffOpts.map(([id, lbl]) =>
+    `<button class="pill ${app.filters.level === id ? 'active' : ''}" onclick="setFilter('level','${id}')">${lbl}</button>`
+  ).join('');
+
+  const statusOpts = [['all', 'Any Status'], ['unanswered', 'Unanswered'], ['incorrect', 'Incorrect'], ['bookmarked', 'Bookmarked']];
+  document.getElementById('status-pills').innerHTML = statusOpts.map(([id, lbl]) =>
+    `<button class="pill ${app.filters.status === id ? 'active' : ''}" onclick="setFilter('status','${id}')">${lbl}</button>`
+  ).join('');
+
+  const matched = app.allQuestions.filter(q => matchesFilter(q));
+  document.getElementById('match-count').innerHTML = total
+    ? `<strong>${matched.length}</strong> of ${total} questions match your filters`
+    : `No question bank loaded yet. Upload <code>tests/nov2026-int-a.json</code> or use <strong>+ Load JSON Bank</strong> below.`;
+  document.getElementById('start-drill-btn').disabled = matched.length === 0;
+
+  // Group by Section -> Category
+  const container = document.getElementById('topics-container');
+  if (!total) { container.innerHTML = ''; return; }
+
+  const sections = ['Reading and Writing', 'Math'].filter(s => app.filters.section === 'all' || app.filters.section === s);
+  let html = '';
+  sections.forEach(sec => {
+    const secQs = app.allQuestions.filter(q => q.section === sec);
+    if (!secQs.length) return;
+    const catMap = {};
+    secQs.forEach(q => {
+      const cat = q.category || 'General';
+      if (!catMap[cat]) catMap[cat] = [];
+      catMap[cat].push(q);
+    });
+    html += `<div class="section-heading"><span>${sec}</span><span>${secQs.length} questions</span></div><div class="topic-grid">`;
+    Object.entries(catMap).forEach(([cat, list]) => {
+      const filtCount = list.filter(q => matchesFilter(q, cat, sec)).length;
+      let cSolved = 0, cRight = 0;
+      list.forEach(q => {
+        const r = app.progress[q.qid];
+        if (r && r.checked) { cSolved++; if (r.correct) cRight++; }
+      });
+      const pct = list.length ? Math.round((cRight / list.length) * 100) : 0;
+      const safeCat = cat.replace(/'/g, "\\'");
+      html += `
+        <div class="topic-card">
+          <div class="topic-head">
+            <div class="topic-name">${cat}</div>
+            <span class="topic-count">${filtCount} / ${list.length}</span>
+          </div>
+          <div class="topic-meta">
+            <span>Mastered: ${cRight}/${list.length}</span>
+            <span>${cSolved ? Math.round((cRight / cSolved) * 100) + '% acc' : 'Not started'}</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:${pct}%"></div></div>
+          <div class="topic-foot">
+            <span style="font-size:0.78rem;color:var(--muted)">${filtCount} matching</span>
+            <button class="primary" ${filtCount === 0 ? 'disabled' : ''} onclick="startTopicDrill('${sec}','${safeCat}')">Practice →</button>
+          </div>
+        </div>
+      `;
+    });
+    html += `</div>`;
+  });
+  container.innerHTML = html;
+}
+
+function setFilter(key, val) {
+  app.filters[key] = val;
+  renderHub();
+}
+
+function shuffleArr(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function prepareQueue(rawList, label) {
+  const doShuffle = document.getElementById('opt-shuffle').checked;
+  const doRandMcq = document.getElementById('opt-rand-mcq').checked;
+  const ordered = doShuffle ? shuffleArr(rawList) : [...rawList];
+
+  app.queue = ordered.map(q => {
+    const item = { ...q, sessionAns: '', sessionChecked: false, sessionCorrect: false };
+    if (q.type === 'mc') {
+      const letters = ['A', 'B', 'C', 'D'];
+      const order = doRandMcq ? shuffleArr(letters) : letters;
+      const newChoices = {};
+      const newImgs = q.choiceImages ? {} : null;
+      let mappedAnswer = q.answer;
+      letters.forEach((dispLetter, idx) => {
+        const origLetter = order[idx];
+        newChoices[dispLetter] = q.choices ? q.choices[origLetter] : '';
+        if (newImgs) newImgs[dispLetter] = q.choiceImages[origLetter];
+        if (origLetter === q.answer) mappedAnswer = dispLetter;
+      });
+      item.displayChoices = newChoices;
+      item.displayImages = newImgs;
+      item.displayCorrect = mappedAnswer;
+    }
+    return item;
+  });
+
+  app.drillLabel = label;
+  app.qIdx = 0;
+  app.elimMode = false;
+  app.eliminated = {};
+  document.getElementById('hub-view').classList.add('hidden');
+  document.getElementById('drill-view').classList.remove('hidden');
+  document.getElementById('drill-title').textContent = label;
+  startStopwatch();
+  renderQuestion();
+}
+
+function startFilteredDrill() {
+  const list = app.allQuestions.filter(q => matchesFilter(q));
+  if (!list.length) return;
+  const secTxt = app.filters.section === 'all' ? 'Mixed Practice' : app.filters.section;
+  prepareQueue(list, `${secTxt} (${list.length} Qs)`);
+}
+
+function startTopicDrill(sec, cat) {
+  const list = app.allQuestions.filter(q => matchesFilter(q, cat, sec));
+  if (!list.length) return;
+  prepareQueue(list, `${cat} (${list.length} Qs)`);
+}
+
+function startStopwatch() {
+  clearInterval(app.stopwatchId);
+  app.qSeconds = 0;
+  updateStopwatch();
+  app.stopwatchId = setInterval(() => {
+    app.qSeconds++;
+    updateStopwatch();
+  }, 1000);
+}
+function updateStopwatch() {
+  const m = Math.floor(app.qSeconds / 60);
+  const s = app.qSeconds % 60;
+  document.getElementById('stopwatch').textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+}
+
+function parseNum(str) {
+  const s = String(str || '').trim().replace(/\s+/g, '');
+  if (!s) return NaN;
+  if (/^[+-]?\d+(\.\d+)?\/[+-]?\d+(\.\d+)?$/.test(s)) {
+    const [a, b] = s.split('/').map(Number);
+    return b === 0 ? NaN : a / b;
+  }
+  return Number(s);
+}
+
+function gradeItem(item, ans) {
+  if (!ans) return false;
+  if (item.type === 'mc') return ans.toUpperCase() === item.displayCorrect.toUpperCase();
+  const norm = s => String(s).trim().replace(/\s+/g, '');
+  const u = norm(ans);
+  const accepted = Array.isArray(item.answer) ? item.answer : [item.answer];
+  if (accepted.some(a => norm(a) === u)) return true;
+  const uNum = parseNum(u);
+  if (!Number.isNaN(uNum)) {
+    return accepted.some(a => {
+      const aNum = parseNum(a);
+      return !Number.isNaN(aNum) && Math.abs(uNum - aNum) < 0.0005;
+    });
+  }
+  return false;
+}
+
+function renderQuestion() {
+  const item = app.queue[app.qIdx];
+  const rec = getRec(item.qid);
+  const isMath = item.section === 'Math';
+  const elimMap = app.eliminated[item.qid] || {};
+
+  document.getElementById('calc-btn').classList.toggle('hidden', !isMath);
+  document.getElementById('ref-btn').classList.toggle('hidden', !isMath);
+  document.getElementById('hl-btn').classList.toggle('hidden', isMath);
+  if (!isMath) document.getElementById('desmos-panel').classList.add('hidden');
+
+  document.getElementById('drill-source').textContent = `${item.testTitle}${item.moduleTitle ? ' · ' + item.moduleTitle : ''} · Q${item.num}`;
+  document.getElementById('nav-pill').textContent = `Question ${app.qIdx + 1} of ${app.queue.length} ▲`;
+  document.getElementById('back-btn').disabled = app.qIdx === 0;
+  document.getElementById('next-btn').textContent = app.qIdx === app.queue.length - 1 ? 'Finish Set' : 'Next';
+
+  const lvlCls = (item.level || '').toLowerCase();
+  const qHeader = `
+    <div class="q-bar">
+      <div class="q-bar-left">
+        <span class="q-num-badge">${app.qIdx + 1}</span>
+        <span class="meta-chip">${item.category}</span>
+        ${item.level ? `<span class="meta-chip ${lvlCls}">${item.level}</span>` : ''}
+        <button class="flag-btn ${rec.bookmarked ? 'flagged' : ''}" onclick="toggleBookmark()">${rec.bookmarked ? '★ Bookmarked' : '☆ Bookmark'}</button>
+      </div>
+      ${item.type === 'mc' ? `<button class="elim-toggle ${app.elimMode ? 'active' : ''}" onclick="toggleElimMode()" title="Cross out choices">A̶B̶C̶</button>` : ''}
+    </div>
+  `;
+
+  let bodyHTML = '';
+  if (item.type === 'mc') {
+    const hasImgs = !!item.displayImages;
+    bodyHTML = `<div class="choices ${hasImgs ? 'grid-2' : ''}">` + ['A','B','C','D'].map(L => {
+      let cls = '';
+      if (item.sessionChecked) {
+        if (L === item.displayCorrect) cls = 'correct';
+        else if (L === item.sessionAns) cls = 'wrong';
+      } else if (item.sessionAns === L) {
+        cls = 'selected';
+      }
+      const elim = !item.sessionChecked && elimMap[L] ? 'eliminated' : '';
+      const content = hasImgs
+        ? `<img class="choice-fig" src="${item.displayImages[L]}" alt="Choice ${L}" />`
+        : `<span>${item.displayChoices[L]}</span>`;
+      return `
+        <div class="choice-row">
+          <button class="choice-btn ${cls} ${elim}" ${item.sessionChecked ? 'disabled' : ''} onclick="selectChoice('${L}')">
+            <span class="choice-letter">${L}</span>
+            <div style="flex:1">${content}</div>
+          </button>
+          ${app.elimMode && !item.sessionChecked ? `<button class="elim-x" onclick="toggleElim('${L}')">${elimMap[L] ? '↩' : '✕'}</button>` : ''}
+        </div>`;
+    }).join('') + `</div>`;
+  } else {
+    bodyHTML = `
+      <div class="spr-wrap">
+        <label style="display:block;font-weight:600;margin-bottom:8px">Student-Produced Response</label>
+        <input id="spr-input" class="spr-input" type="text" maxlength="10" ${item.sessionChecked ? 'disabled' : ''} value="${(item.sessionAns || '').replace(/"/g,'&quot;')}" placeholder="Enter answer (e.g. 3/5 or 0.6)" oninput="setSpr(this.value)" onkeydown="if(event.key==='Enter')checkAnswer()" />
+        <div class="spr-hint">Enter fractions (<code>3/5</code>) or decimals (<code>0.6</code>). No commas, %, or $.</div>
+      </div>`;
+  }
+
+  const actionsHTML = !item.sessionChecked
+    ? `<div class="action-strip"><button id="check-btn" class="primary" ${!item.sessionAns ? 'disabled' : ''} onclick="checkAnswer()">Check Answer</button><button onclick="revealAnswer()">Show Explanation</button></div>`
+    : `<div class="action-strip"><button onclick="retryQuestion()">Try Again</button>${app.qIdx < app.queue.length - 1 ? `<button class="primary" onclick="stepQ(1)">Next Question →</button>` : `<button class="primary" onclick="exitDrill()">Back to Hub</button>`}</div>`;
+
+  let feedbackHTML = '';
+  if (item.sessionChecked) {
+    const keyDisplay = item.type === 'mc'
+      ? item.displayCorrect
+      : (item.displayAnswer || (Array.isArray(item.answer) ? item.answer[0] : item.answer));
+    feedbackHTML = `
+      <div class="feedback-box ${item.sessionCorrect ? 'ok' : 'bad'}">
+        <div class="feedback-head ${item.sessionCorrect ? 'ok' : 'bad'}">
+          <span>${item.sessionCorrect ? '✓ Correct!' : '✕ Incorrect'}</span>
+          <span style="font-size:0.86rem;color:var(--muted)">Correct Answer: <strong style="color:var(--text)">${keyDisplay}</strong></span>
+        </div>
+        <div>${item.explanation || 'No explanation provided.'}</div>
+      </div>
+    `;
+  }
+
+  const stage = document.getElementById('stage');
+  if (!isMath) {
+    stage.innerHTML = `
+      <div class="split">
+        <div class="pane pane-left" id="passage-pane">
+          ${item.image ? `<img class="q-fig" src="${item.image}" alt="Passage figure" />` : ''}
+          ${item.passage || ''}
+        </div>
+        <div class="pane">
+          ${qHeader}
+          <div class="q-prompt">${item.prompt}</div>
+          ${bodyHTML}
+          ${actionsHTML}
+          ${feedbackHTML}
+        </div>
+      </div>`;
+  } else {
+    stage.innerHTML = `
+      <div class="single-stage">
+        <div class="single-inner">
+          ${qHeader}
+          ${item.image ? `<img class="q-fig" src="${item.image}" alt="Math figure" />` : ''}
+          <div class="q-prompt">${item.prompt}</div>
+          ${bodyHTML}
+          ${actionsHTML}
+          ${feedbackHTML}
+        </div>
+      </div>`;
+  }
+  renderMath(stage);
+}
+
+function selectChoice(L) {
+  const item = app.queue[app.qIdx];
+  if (item.sessionChecked) return;
+  item.sessionAns = L;
+  renderQuestion();
+}
+
+function setSpr(val) {
+  const item = app.queue[app.qIdx];
+  item.sessionAns = val.trim();
+  const btn = document.getElementById('check-btn');
+  if (btn) btn.disabled = !item.sessionAns;
+}
+
+function checkAnswer() {
+  const item = app.queue[app.qIdx];
+  if (!item.sessionAns || item.sessionChecked) return;
+  clearInterval(app.stopwatchId);
+  item.sessionChecked = true;
+  item.sessionCorrect = gradeItem(item, item.sessionAns);
+  const rec = getRec(item.qid);
+  rec.userAns = item.sessionAns;
+  rec.checked = true;
+  rec.correct = item.sessionCorrect;
+  rec.attempts = (rec.attempts || 0) + 1;
+  saveProgress();
+  renderQuestion();
+}
+
+function revealAnswer() {
+  const item = app.queue[app.qIdx];
+  if (item.sessionChecked) return;
+  clearInterval(app.stopwatchId);
+  item.sessionChecked = true;
+  item.sessionCorrect = false;
+  const rec = getRec(item.qid);
+  if (!rec.checked) {
+    rec.checked = true;
+    rec.correct = false;
+    rec.attempts = (rec.attempts || 0) + 1;
+    saveProgress();
+  }
+  renderQuestion();
+}
+
+function retryQuestion() {
+  const item = app.queue[app.qIdx];
+  item.sessionAns = '';
+  item.sessionChecked = false;
+  item.sessionCorrect = false;
+  startStopwatch();
+  renderQuestion();
+}
+
+function toggleBookmark() {
+  const item = app.queue[app.qIdx];
+  const rec = getRec(item.qid);
+  rec.bookmarked = !rec.bookmarked;
+  saveProgress();
+  renderQuestion();
+}
+
+function toggleElimMode() { app.elimMode = !app.elimMode; renderQuestion(); }
+function toggleElim(L) {
+  const item = app.queue[app.qIdx];
+  if (!app.eliminated[item.qid]) app.eliminated[item.qid] = {};
+  app.eliminated[item.qid][L] = !app.eliminated[item.qid][L];
+  renderQuestion();
+}
+
+function highlightSelection() {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed) return;
+  const pane = document.getElementById('passage-pane');
+  if (!pane || !pane.contains(sel.anchorNode)) return;
+  try {
+    const range = sel.getRangeAt(0);
+    const mark = document.createElement('mark');
+    mark.title = 'Click to remove highlight';
+    mark.onclick = () => mark.replaceWith(...mark.childNodes);
+    range.surroundContents(mark);
+    sel.removeAllRanges();
+  } catch {}
+}
+
+function stepQ(delta) {
+  const next = app.qIdx + delta;
+  if (next < 0) return;
+  if (next >= app.queue.length) { exitDrill(); return; }
+  app.qIdx = next;
+  startStopwatch();
+  renderQuestion();
+}
+
+function exitDrill() {
+  clearInterval(app.stopwatchId);
+  document.getElementById('desmos-panel').classList.add('hidden');
+  document.getElementById('drill-view').classList.add('hidden');
+  document.getElementById('hub-view').classList.remove('hidden');
+  renderHub();
+}
+
+function openNavModal() {
+  const cells = app.queue.map((item, i) => {
+    const rec = app.progress[item.qid];
+    const cls = item.sessionChecked ? (item.sessionCorrect ? 'ok' : 'bad') : '';
+    const fl = rec && rec.bookmarked;
+    const cur = i === app.qIdx ? 'current' : '';
+    return `<button class="nav-cell ${cls} ${cur}" onclick="jumpTo(${i})">${i + 1}${fl ? '<span class="dot"></span>' : ''}</button>`;
+  }).join('');
+  openModal(`
+    <div class="modal-head"><h3>${app.drillLabel}</h3><button onclick="closeModal()">✕</button></div>
+    <p style="color:var(--muted);margin:0 0 10px;font-size:0.88rem">Green = Correct · Red = Incorrect · Dashed = Unchecked · Yellow dot = Bookmarked</p>
+    <div class="nav-grid">${cells}</div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px">
+      <button onclick="closeModal()">Continue</button>
+      <button class="primary" onclick="closeModal();exitDrill()">Back to Hub</button>
+    </div>
+  `);
+}
+function jumpTo(i) { app.qIdx = i; closeModal(); startStopwatch(); renderQuestion(); }
+function openRefSheet() {
+  openModal(`<div class="modal-head"><h3>Math Reference Sheet</h3><button onclick="closeModal()">✕</button></div><img src="${app.refImage}" style="width:100%;border-radius:8px;background:#fff" alt="SAT Math Reference Sheet" />`, true);
+}
+function toggleDesmos() {
+  const panel = document.getElementById('desmos-panel');
+  const frame = document.getElementById('desmos-frame');
+  const opening = panel.classList.contains('hidden');
+  if (opening && !frame.src) frame.src = 'https://www.desmos.com/testing/cb-sat-ap/graphing';
+  panel.classList.toggle('hidden');
+}
+function openModal(html, wide = false) {
+  const box = document.getElementById('modal-box');
+  box.className = 'modal' + (wide ? ' wide' : '');
+  box.innerHTML = html;
+  document.getElementById('modal-overlay').classList.remove('hidden');
+}
+function closeModal() { document.getElementById('modal-overlay').classList.add('hidden'); }
+
+function resetProgress() {
+  if (!confirm('Clear all saved Question Bank progress and bookmarks?')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  app.progress = {};
+  renderHub();
+}
+
+document.addEventListener('keydown', e => {
+  if (document.getElementById('drill-view').classList.contains('hidden')) return;
+  if (!document.getElementById('modal-overlay').classList.contains('hidden')) {
+    if (e.key === 'Escape') closeModal();
+    return;
+  }
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === 'ArrowRight') stepQ(1);
+  if (e.key === 'ArrowLeft') stepQ(-1);
+  if (e.key === 'Enter') checkAnswer();
+});
+
+autoLoadBanks();
+</script>
+</body>
+</html>
